@@ -1,0 +1,27 @@
+# Open Questions for Jeff — running log
+
+Ask concise questions; record Jeff's **verbatim** answers in
+`open-questions-jeff-responses.md` (or inline below). This file is the
+async-decision trail.
+
+## Outstanding
+
+_None — all current questions answered by Jeff's email, 11 Dec 2026.
+New questions are added here as they arise during the sprints._
+
+## Answered
+
+D1–D15 are settled (from the plan's decision record, 14 Oct 2026) —
+see `PROJECT_INITIATION.md` §11 and `docs/project-plan.md` §17.
+
+| # | Date answered | Question | Answer |
+|---|---------------|----------|--------|
+| Q7 | 16 Nov 2026 | Confirm the fixed 7-week / 112 h delivery window — 3 two-week sprints + a 1-week release sprint? | Jeff agreed — the window is fixed at 7 weeks / 112 h; Sprint-4 hardening prep is pulled into Sprint 3 |
+| Q8 | 10 Dec 2026 | Public repo confirmed + which licence? | "OK to be public on GitHub and an MIT licence is fine too" |
+| Q1 | 11 Dec 2026 | Working dates + Jeff's availability for the proposed meeting times? | "Times all fine, including Thu 31 Dec for the sprint review — that suits me." (Kick-off email item 1) |
+| Q2 | 11 Dec 2026 | USB drive arrangement for backups? | "USB backups: yes — stick kept away from the PC, weekly copy, last 4 kept." (item 2). Procedure recorded in ADR-007 + the recovery guide |
+| Q3 | 11 Dec 2026 | Non-technical reviewer (P04) — who and when? | "Reviewer: yes — Jackie. I'll set it up for the last week of January." (item 3) → usability session w/c 25 Jan 2027 (Sprint 3) |
+| Q4 | 11 Dec 2026 | UAT dates now that working dates are set? | Covered by item 1: "Times all fine" — UAT confirmed **Tue 2 Feb 2027**, ~2 h, on Jeff's usual PC |
+| Q5 | 11 Dec 2026 | Installer signing ever wanted? | "Signing: stay unsigned." (item 4) — reaffirms the 14 Oct decision (D11) |
+| Q6 | 11 Dec 2026 | Real product/component names + vocab lists to preload? | "Vocab lists: I'll send them over before Christmas." (item 5) — lists due before 21 Dec 2026 |
+| Q8a | 11 Dec 2026 | Public GitHub Release downloads, or tag+notes only with USB delivery? | "Public installer download: yes, fine." (item 6) — releases publish the installer + checksum publicly; USB handover still happens (D11) |

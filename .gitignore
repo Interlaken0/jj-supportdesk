@@ -1,0 +1,32 @@
+# dependencies / builds
+node_modules/
+dist/
+out/
+release/
+*.tsbuildinfo
+
+# app data & backups — never commit real data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+backups/
+exports/
+sample-real-data.*
+
+# secrets / env — belt and braces for a public repo
+.env
+.env.*
+*.env
+
+# test coverage output
+coverage/
+
+# logs / OS / editors
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

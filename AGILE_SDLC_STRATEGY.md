@@ -333,8 +333,8 @@ order**, none are optional, later work depends on them:
 | 0.4 ✓ | Create Trello board — lists: Backlog, Ready, In Progress (WIP 1), Review/Test (WIP 2), Jeff Review/UAT, Done; labels: Sprint 1–4, feature, defect, security, documentation, priority; Blocked label | Screenshot → `process-trello-board.png` — done 14 Dec 2026, saved to `docs/portfolio-evidence/screenshots/` |
 | 0.5 ✓ | Populate Backlog from US01–US13 (one card each, with acceptance criteria) | Cards linked from `docs/requirements/user-stories.md` — done 14 Dec 2026 |
 | 0.6 | Confirm `PROJECT_INITIATION.md`, this file, `docs/requirements/*` are current (personas, use cases, stories, F/NFR, wireframe draft) | Docs committed; Jeff reviews |
-| 0.7 ✓ | Kick-off review with Jeff (all kick-off questions already answered via email 11 Dec 2026 — USB Q2, reviewer Q3, UAT Q4, signing Q5, vocab Q6, releases Q8a) | Answers recorded in `docs/open-questions-jeff.md` — baseline-doc review requested by email 14 Dec 2026; Jeff's reply to be logged on receipt |
-| 0.8 ✓ | Schedule the standing meetings: sprint planning 30 min, weekly review 15 min, sprint review 30 min, retro 20 min — all inside working hours, Mon–Fri only | Calendar + the cadence table above — done 14 Dec 2026: 16 entries in Google Calendar, invitations sent to Jeff, schedule confirmation emailed |
+| 0.7 ✓ | Kick-off review with Jeff (all kick-off questions already answered via email 11 Dec 2026 — USB Q2, reviewer Q3, UAT Q4, signing Q5, vocab Q6, releases Q8a) | Answers recorded in `docs/open-questions-jeff.md` — baseline docs + acceptance criteria confirmed by Jeff's email, 14 Dec 2026 |
+| 0.8 ✓ | Schedule the standing meetings: sprint planning 30 min, weekly review 15 min, sprint review 30 min, retro 20 min — all inside working hours, Mon–Fri only | Calendar + the cadence table above — done 14 Dec 2026: 16 entries in Google Calendar, invitations sent to Jeff; schedule confirmed by Jeff's email same day ("all dates good") |
 
 Application scaffolding, test configuration and CI/CD set-up are
 implementation work — they happen in Week 2 (Days 6–9 below), not before

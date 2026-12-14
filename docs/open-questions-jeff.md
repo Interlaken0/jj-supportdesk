@@ -11,7 +11,12 @@ New questions are added here as they arise during the sprints._
 
 - **14 Dec 2026 (Day 1, Sprint 1):** checked at end of day — no new
   questions arose. Jeff's kick-off review of the baseline docs
-  requested by email (0.7).
+  requested by email (0.7) — **confirmed same day (Jeff's email,
+  22:45):** "looked over 1 and 3 and the three docs in requirements
+  (number 2) and all seem good… specifically checked the acceptance
+  criteria (US01–US13) and all are good." Meeting schedule also
+  confirmed: "all dates good (subject to any unforeseen
+  circumstances), and marked in my calender."
 
 ## Answered
 

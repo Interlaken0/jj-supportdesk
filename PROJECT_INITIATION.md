@@ -71,8 +71,10 @@ for one developer, not a claim to run a full Scrum team.
 
 Sprints 1–3: 32 h each; Sprint 4 completion week: 16 h — 112 h total
 including contingency (the shortened 28–31 Dec week retains its full
-16 h). Meetings (planning 30 min, weekly review 15 min, sprint review
-30 min, retro 20 min) are inside that capacity. Full detail:
+16 h). Meetings (sprint planning Day-1 9:30am / 30 min, weekly review
+Fridays 10am / 15 min, sprint review on each sprint-end date / 30 min,
+retro 20 min — times agreed by Jeff, kick-off email item 1, 11 Dec
+2026; UAT Tue 2 Feb 2027 ~2 h) are inside that capacity. Full detail:
 `AGILE_SDLC_STRATEGY.md`.
 
 **Key milestones:** start Mon 14 Dec 2026 · Week 1 ends Fri 18 Dec 2026 ·

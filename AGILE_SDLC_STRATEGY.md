@@ -105,13 +105,14 @@ screenshots.**
 
 | Ceremony | When | Length | Purpose |
 |----------|------|--------|---------|
-| Sprint planning | Day 1 of each sprint | 30 min | Pull Ready cards, agree acceptance criteria + hour estimates |
+| Sprint planning | Day 1 of each sprint, 9:30am — Mon 14 Dec, Mon 4 Jan, Mon 18 Jan, Mon 1 Feb (times agreed Jeff, kick-off email item 1, 11 Dec 2026) | 30 min | Pull Ready cards, agree acceptance criteria + hour estimates |
 | Board update | Each working day | ~5 min | Written progress/blockers note (stand-up substitute) |
 | Weekly update to Jeff | Last working day of each working week (Thu 31 Dec in Week 2; none during the Christmas break) | ~5 lines (email) | Short progress/blockers summary + numbered questions (see `docs/milestone-reports/README.md`) |
-| Weekly review | Weekly | 15 min | Progress check with Jeff; combine with sprint review at boundaries |
-| Sprint review | Last day of sprint | 30 min | Demo; Jeff accepts or returns cards |
+| Weekly review | Fridays 10am — Week 2's lands Thu 31 Dec (agreed Jeff, 11 Dec 2026) | 15 min | Progress check with Jeff; combine with sprint review at boundaries |
+| Sprint review | Last day of each sprint — Thu 31 Dec, Fri 15 Jan, Fri 29 Jan, Fri 5 Feb (dates agreed Jeff, 11 Dec 2026) | 30 min | Demo; Jeff accepts or returns cards |
 | Milestone report | Last day of sprint | written (email) | Sprint outcome + hours + decisions needed → `docs/milestone-reports/` |
 | Retrospective | Last day of sprint | 20 min | Template below; one or two owned improvements |
+| UAT | Tue 2 Feb 2027, ~2 h, on Jeff's usual PC (agreed Jeff, 11 Dec 2026 — Q4) | ~2 h | Formal acceptance of the installed build |
 
 ## Tech stack (what you're building with)
 
@@ -291,6 +292,33 @@ hardware/DLL integration · telemetry · any Phase-2 stretch work.
 > performance checks) is pulled into Sprint 3 so the completion week is
 > genuinely just gates, UAT, fixes, release and handover.
 
+### Branching
+
+`main` stays green — never commit directly to it. All work happens on
+that week's branch; open a PR into `main` every last working day of the
+week (checks run on the PR — US12), merge when green, then check out the
+next week's branch. All seven branches are pre-created and pushed:
+`week-1` … `week-7` on GitHub.
+
+| Branch | Dates | Sprint |
+|--------|-------|--------|
+| `week-1` | Mon 14 – Fri 18 Dec 2026 | 1 |
+| `week-2` | Mon 28 – Thu 31 Dec 2026 | 1 |
+| `week-3` | Mon 4 – Fri 8 Jan 2027 | 2 |
+| `week-4` | Mon 11 – Fri 15 Jan 2027 | 2 |
+| `week-5` | Mon 18 – Fri 22 Jan 2027 | 3 |
+| `week-6` | Mon 25 – Fri 29 Jan 2027 | 3 |
+| `week-7` | Mon 1 – Fri 5 Feb 2027 | 4 |
+
+End-of-week rhythm (also flagged under each week's last day):
+
+```bash
+git push -u origin week-N          # push the week's work
+# Open PR week-N → main on GitHub; merge when checks pass
+git checkout main && git pull      # update local main
+git checkout week-N+1              # start the next week
+```
+
 ### Preparation checklist (inside Week 1)
 
 No implementation begins before authorisation on **Mon 14 Dec 2026**.
@@ -301,12 +329,12 @@ order**, none are optional, later work depends on them:
 |---|------|-------------------|
 | 0.1 | Baseline approved — assessor go-ahead confirmed (10 Dec 2026); working dates fixed by the revised schedule: **Mon 14 Dec 2026 – Fri 5 Feb 2027** | Dates written into `PROJECT_INITIATION.md` and this file's timeline table |
 | 0.2 ✓ | Confirm GitHub plan limits (public repos get free standard Actions minutes; still check artefact storage + branch rules) | Note in `CI_CD_AND_RELEASES_GUIDE.md` — done 14 Dec 2026 (free plan OK) |
-| 0.3 | Create **public** GitHub repo `jj-supportdesk`; `git init`; first commit; **MIT** LICENCE file — public + MIT confirmed by Jeff (Q8, 10 Dec 2026) | Repo URL, first commit on `main` |
-| 0.4 | Create Trello board — lists: Backlog, Ready, In Progress (WIP 1), Review/Test (WIP 2), Jeff Review/UAT, Done; labels: Sprint 1–4, feature, defect, security, documentation, priority; Blocked label | Screenshot → `process-trello-board.png` |
-| 0.5 | Populate Backlog from US01–US13 (one card each, with acceptance criteria) | Cards linked from `docs/requirements/user-stories.md` |
+| 0.3 ✓ | Create **public** GitHub repo `jj-supportdesk`; `git init`; first commit; **MIT** LICENCE file — public + MIT confirmed by Jeff (Q8, 10 Dec 2026) | Repo URL, first commit on `main` — done 14 Dec 2026: github.com/Interlaken0/jj-supportdesk, commit `16446df` |
+| 0.4 ✓ | Create Trello board — lists: Backlog, Ready, In Progress (WIP 1), Review/Test (WIP 2), Jeff Review/UAT, Done; labels: Sprint 1–4, feature, defect, security, documentation, priority; Blocked label | Screenshot → `process-trello-board.png` — done 14 Dec 2026, saved to `docs/portfolio-evidence/screenshots/` |
+| 0.5 ✓ | Populate Backlog from US01–US13 (one card each, with acceptance criteria) | Cards linked from `docs/requirements/user-stories.md` — done 14 Dec 2026 |
 | 0.6 | Confirm `PROJECT_INITIATION.md`, this file, `docs/requirements/*` are current (personas, use cases, stories, F/NFR, wireframe draft) | Docs committed; Jeff reviews |
-| 0.7 | Kick-off review with Jeff (all kick-off questions already answered via email 11 Dec 2026 — USB Q2, reviewer Q3, UAT Q4, signing Q5, vocab Q6, releases Q8a) | Answers recorded in `docs/open-questions-jeff.md` |
-| 0.8 | Schedule the standing meetings: sprint planning 30 min, weekly review 15 min, sprint review 30 min, retro 20 min — all inside working hours, Mon–Fri only | Calendar + the cadence table above |
+| 0.7 ✓ | Kick-off review with Jeff (all kick-off questions already answered via email 11 Dec 2026 — USB Q2, reviewer Q3, UAT Q4, signing Q5, vocab Q6, releases Q8a) | Answers recorded in `docs/open-questions-jeff.md` — baseline-doc review requested by email 14 Dec 2026; Jeff's reply to be logged on receipt |
+| 0.8 ✓ | Schedule the standing meetings: sprint planning 30 min, weekly review 15 min, sprint review 30 min, retro 20 min — all inside working hours, Mon–Fri only | Calendar + the cadence table above — done 14 Dec 2026: 16 entries in Google Calendar, invitations sent to Jeff, schedule confirmation emailed |
 
 Application scaffolding, test configuration and CI/CD set-up are
 implementation work — they happen in Week 2 (Days 6–9 below), not before
@@ -338,12 +366,12 @@ installer spike installs · green CI · retro 1.
 #### Days — Week 1 (Mon 14 – Fri 18 Dec 2026)
 
 - **Day 1 — Mon 14 Dec — kick-off & baseline** · ~3 h · M
-  - [ ] Sprint planning with Jeff (30 min): pull Ready cards, agree
+  - [x] Sprint planning with Jeff (30 min, 9:30am): pull Ready cards, agree
         acceptance + hours; confirm requirements baseline (stories +
         acceptance criteria)
-  - [ ] Preparation checklist items 0.1–0.5 (repo, board, backlog) and
+  - [x] Preparation checklist items 0.1–0.5 (repo, board, backlog) and
         0.8 (standing meetings scheduled)
-  - [ ] Open questions logged; Jeff kick-off review requested (0.7)
+  - [x] Open questions logged; Jeff kick-off review requested (0.7)
   - **Done when:** board live, Sprint-1 cards estimated and pulled,
         meetings booked.
 
@@ -381,6 +409,8 @@ installer spike installs · green CI · retro 1.
   - [ ] Trello backlog finalised; development workflow preparation
         complete; weekly email update to Jeff
   - **Done when:** artefacts committed; backlog ready for Week 2.
+
+- **End of week — branch:** push `week-1` → PR `week-1` into `main` → merge when checks are green → `git checkout main && git pull` → `git checkout week-2`.
 
 #### Christmas break — Mon 21 – Sun 27 Dec 2026 — no development (0 h)
 
@@ -434,6 +464,8 @@ installer spike installs · green CI · retro 1.
         email update (last working day of Week 2)
   - **Done when:** spike installer installs; green pipeline on `main`;
         exit criteria met; report sent; retro filed.
+
+- **End of week — branch:** push `week-2` → PR `week-2` into `main` → merge when green → `git checkout main && git pull` → `git checkout week-3`.
 
 **Evidence shots this sprint:** `code-schema.png` · `db-erd.png` ·
 `wireframe-diagram.png` · `process-trello-board.png` ·
@@ -500,6 +532,8 @@ green · full lifecycle demoed · queue rules reviewed with Jeff · retro 2.
   - [ ] Manual priority override stores `reason` → shows `Manual: <reason>`
   - **Done when:** boundary tests green; explanation matches the maths.
 
+- **End of week — branch:** push `week-3` → PR `week-3` into `main` → merge when green → `git checkout main && git pull` → `git checkout week-4`.
+
 #### Days — Week 4 (Mon 11 – Fri 15 Jan 2027)
 
 - **Day 6 — Mon 11 Jan — queue view + issue detail** · ~3 h · L
@@ -543,6 +577,8 @@ green · full lifecycle demoed · queue rules reviewed with Jeff · retro 2.
         (`milestone-reports/sprint-2.md`) · weekly email update
   - **Done when:** suite green; coverage on logic modules tracking
         ≥80%; exit criteria met; report sent; retro filed.
+
+- **End of week — branch:** push `week-4` → PR `week-4` into `main` → merge when green → `git checkout main && git pull` → `git checkout week-5`.
 
 **Evidence shots this sprint:** `code-priority-rule.png` ·
 `db-live-rows.png` · `queue-filters.png` ·
@@ -606,6 +642,8 @@ rehearsed · release candidate + UAT-ready checklist · retro 3.
   - **Done when:** accuracy + performance results recorded; refinement
         noted.
 
+- **End of week — branch:** push `week-5` → PR `week-5` into `main` → merge when green → `git checkout main && git pull` → `git checkout week-6`.
+
 #### Days — Week 6 (Mon 25 – Fri 29 Jan 2027)
 
 - **Day 6 — Mon 25 Jan — export & restore (US09)** · ~3 h · L
@@ -653,6 +691,8 @@ rehearsed · release candidate + UAT-ready checklist · retro 3.
         update
   - **Done when:** RC tagged; only gates/UAT/fixes/release remain.
 
+- **End of week — branch:** push `week-6` → PR `week-6` into `main` → merge when green → `git checkout main && git pull` → `git checkout week-7`.
+
 **Evidence shots this sprint:** `search-match-reasons.png` ·
 `report-csv.png` · `backup-restore.png` · `tests-XX-passing.png` (real
 count) · `ui-queue-light.png` / `ui-issue-detail-dark.png` ·
@@ -686,6 +726,8 @@ portfolio evidence assembled.
   - **Done when:** all gates green on the release candidate.
 
 - **Day 2 — Tue 2 Feb — UAT with Jeff** · ~3 h · L
+  - [ ] UAT session ~2 h on Jeff's usual PC (agreed Jeff, kick-off
+        email item 1, 11 Dec 2026 — Q4)
   - [ ] Jeff runs UAT01–15 on the **installed** app; you capture
         `uatNN-*.png` evidence per script
   - [ ] Record expected vs actual, pass/fail, defect IDs
@@ -716,6 +758,8 @@ portfolio evidence assembled.
         milestone report (`milestone-reports/sprint-4.md`) · final
         weekly email update
   - **Done when:** signed-off build delivered; evidence index complete.
+
+- **End of week — branch:** push `week-7` → PR `week-7` into `main` → merge when green. Final PR — then tag the release per `CI_CD_AND_RELEASES_GUIDE.md`.
 
 **Evidence shots this sprint:** `uat01-…uat15-*.png` ·
 `process-release-*.png` · `process-commits.png` · `diagnostics-log.png`

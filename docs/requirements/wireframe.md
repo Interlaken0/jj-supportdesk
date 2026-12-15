@@ -1,4 +1,4 @@
-# Wireframes — JJ SupportDesk
+# Wireframes: JJ SupportDesk
 
 Three primary views + a reports panel + settings. Restrained neutral
 surfaces, one accent colour, consistent spacing, readable type; icons
@@ -6,7 +6,7 @@ support labels. System theme default with light/dark override.
 
 > Replace the ASCII sketches with drawn wireframes (or annotated
 > mock screenshots) during Sprint 1; keep this file in sync with what
-> actually gets built — the final image goes to
+> gets built; the final image goes to
 > `docs/portfolio-evidence/screenshots/wireframe-diagram.png`.
 
 ## 1. Work queue (home)
@@ -71,7 +71,7 @@ support labels. System theme default with light/dark override.
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-- Every hit shows its **score and match reasons** (US06) — the app
+- Every hit shows its **score and match reasons** (US06): the app
   never invents an answer; an empty result is a designed empty state.
 
 ## 4. Reports panel & settings

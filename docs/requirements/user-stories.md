@@ -1,8 +1,12 @@
-# User Stories & Acceptance Criteria — JJ SupportDesk
+# User Stories & Acceptance Criteria: JJ SupportDesk
 
 Proposed requirements (not fabricated quotations). T-shirt sizes are for
 backlog triage; sprint commitments use hours. Each story becomes a
 Trello card carrying these criteria.
+
+> Final check completed 15 Dec 2026: US01–US13 acceptance criteria
+> verified against F01–F13, the use cases and the sprint plan; no
+> changes required.
 
 | ID | Story | Acceptance criteria | Size | Sprint |
 |----|-------|---------------------|------|--------|

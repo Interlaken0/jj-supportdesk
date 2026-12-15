@@ -1,4 +1,4 @@
-# Architecture — JJ SupportDesk
+# Architecture: JJ SupportDesk
 
 ## Process boundary
 
@@ -14,11 +14,11 @@ flowchart TD
 
 - **Renderer (untrusted):** React views only. No Node APIs, no SQL, no
   file paths, no network.
-- **Preload (bridge):** explicit, named invoke methods — the only door.
+- **Preload (bridge):** explicit, named invoke methods, the only door.
 - **Main (trusted):** handlers validate sender + args (Zod), own the DB,
   dialogs and file system; call pure logic modules.
 - **Logic (pure):** search scoring, priority, lifecycle guards, report
-  arithmetic — no Electron imports; unit-testable in plain Node/Vitest.
+  arithmetic (no Electron imports; unit-testable in plain Node/Vitest).
 - **Storage:** better-sqlite3 behind a small interface (swap-able per
   initiation principle 6); migrations; WAL; consistent backup API.
 

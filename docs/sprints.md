@@ -1,4 +1,4 @@
-# Sprint Log — JJ SupportDesk
+# Sprint Log: JJ SupportDesk
 
 One row per boundary event; retros live in `docs/retrospectives/`.
 
@@ -33,10 +33,10 @@ Mon 21 – Sun 27 Dec 2026 (0 h) · no development Fri 1 Jan 2027 ·
 Record every scope change: date · request · reason · effort · displaced
 work · Jeff's decision. (None yet.)
 
-## Agreed times — confirmed by Jeff's email, 11 Dec 2026
+## Agreed times (confirmed by Jeff's email, 11 Dec 2026)
 
 - Sprint planning: **Mon 14 Dec 2026, 9:30am** (30 min)
-- Weekly review: **Fridays 10:00am** (15 min) — Week 2's lands Thu 31 Dec
+- Weekly review: **Fridays 10:00am** (15 min); Week 2's lands Thu 31 Dec
 - Sprint reviews: **Thu 31 Dec 2026 · Fri 15 Jan · Fri 29 Jan ·
   Fri 5 Feb 2027** (30 min each)
 - UAT: **Tue 2 Feb 2027**, ~2 h, on Jeff's usual PC
@@ -44,15 +44,15 @@ work · Jeff's decision. (None yet.)
 
 ## Meeting notes index
 
-Short dated notes per planning/review session — even three lines counts
+Short dated notes per planning/review session. Even three lines counts
 as evidence. Link or inline below.
 
-- _Milestone reports:_ `milestone-reports/sprint-1..4.md` — emailed to
+- _Milestone reports:_ `milestone-reports/sprint-1..4.md`, emailed to
   Jeff at each sprint boundary (Thu 31 Dec 2026 · Fri 15 Jan 2027 ·
   Fri 29 Jan 2027 · Fri 5 Feb 2027); weekly email updates per
   `milestone-reports/README.md`.
 - _Sprint 1 planning (Mon 14 Dec 2026, 9:30am, ~30 min):_ Reviewed the
-  sprint plan with Jeff — he agreed the Sprint-1 scope (Week 1:
+  sprint plan with Jeff; he agreed the Sprint-1 scope (Week 1:
   requirements and design; Week 2: app, database, theme, installer and
   CI foundations), the acceptance criteria and hour estimates on the
   cards pulled, and the full four-sprint schedule including all review

@@ -1,8 +1,8 @@
-# Sprint 4 milestone report — JJ SupportDesk
+# Sprint 4 milestone report: JJ SupportDesk
 
-**Sprint:** 4 — Completion: testing, deployment & handover (Week 7: 1–5 Feb 2027)
-**Sprint goal:** Accepted, installed, documented, handed over — in one week.
-**Report date:** Fri 5 Feb 2027 — sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
+**Sprint:** 4 (Completion: testing, deployment & handover) · Week 7: 1–5 Feb 2027
+**Sprint goal:** Accepted, installed, documented, handed over, in one week.
+**Report date:** Fri 5 Feb 2027, sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
 
 ## Done this sprint
 
@@ -25,7 +25,7 @@
 
 ## Review outcome
 
-_Jeff's decision — verbatim where possible. Include the sign-off record
+_Jeff's decision (verbatim where possible). Include the sign-off record
 (UAT acceptance, dated)._
 
 ## Decisions needed from you
@@ -35,7 +35,7 @@ _Jeff's decision — verbatim where possible. Include the sign-off record
 
 ## Next sprint preview
 
-- None — project closes at handover. Post-handover: Jeff runs maintenance per `../deployment-handover.md`; record any agreed follow-ups here.
+- None; the project closes at handover. Post-handover: Jeff runs maintenance per `../deployment-handover.md`; record any agreed follow-ups here.
 
 ---
 Answers recorded verbatim in `../open-questions-jeff.md`; review outcome

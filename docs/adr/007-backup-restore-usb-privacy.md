@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed (D14). Jeff provides an external USB drive (D10) — arrangement
+Proposed (D14). Jeff provides an external USB drive (D10). Arrangement
 agreed 11 Dec 2026: stick kept away from the PC, backup copied across
 weekly, last 4 backups kept.
 
@@ -13,9 +13,9 @@ privacy requests must be honoured across live data **and** backups.
 
 ## Options considered
 
-- **In-app consistent backup + validated atomic restore + documented USB copies** — chosen.
-- **Same-disk copies only** — protects against mistakes, not disk loss; insufficient alone.
-- **Cloud backup** — excluded (offline product; no customer content off-device).
+- **In-app consistent backup + validated atomic restore + documented USB copies**: chosen.
+- **Same-disk copies only**: protects against mistakes, not disk loss; insufficient alone.
+- **Cloud backup**: excluded (offline product; no customer content off-device).
 
 ## Decision
 
@@ -40,14 +40,14 @@ privacy requests must be honoured across live data **and** backups.
 
 Availability (recoverable) + confidentiality (sensitive data stays
 local/removable) + integrity (atomic, validated). Aligns with data
-minimisation and honest erasure limits — physical deletion from every
+minimisation and honest erasure limits: physical deletion from every
 backup/free text can't be proven by clearing one field [R8–R9].
 
 ## Consequences
 
 - Positive: demonstrated recovery (UAT14); clear operational owner
   (Jeff, D13); privacy procedure is auditable.
-- Negative: redaction across backups is procedural, not automatic —
+- Negative: redaction across backups is procedural, not automatic;
   the checklist and privacy-action record carry the burden; test on
   synthetic examples.
 

@@ -1,4 +1,7 @@
-# Use Cases — JJ SupportDesk
+# Use Cases: JJ SupportDesk
+
+> Final check completed 15 Dec 2026: UC01–UC07 current and consistent
+> with `docs/workflow.md` and the lifecycle rules; no changes required.
 
 | ID | Actor & trigger | Main flow | Alternative / error outcome |
 |----|-----------------|-----------|------------------------------|
@@ -21,5 +24,5 @@ Resolved/Closed→ Investigating (reopen; unarchives)
 ```
 
 Every transition appends a timestamped history entry (actor + reason
-where required). Normal operation never rewrites history — controlled
+where required). Normal operation never rewrites history. Controlled
 privacy redaction is the only recorded exception.

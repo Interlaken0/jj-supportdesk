@@ -1,8 +1,8 @@
-# Algorithms & Data Structures — JJ SupportDesk
+# Algorithms & Data Structures: JJ SupportDesk
 
 Each rule is stated twice: the working description, then plain-language
 pseudocode a non-technical reader (P04) can follow. All logic is pure
-functions — no Electron, no UI — unit-tested with an injected clock.
+functions (no Electron, no UI), unit-tested with an injected clock.
 
 ## 1. Priority scoring (F07)
 
@@ -50,9 +50,9 @@ GIVEN Jeff's search words
 ```
 
 Structures: normalised term `Set`s per field (Set lookup O(1));
-candidates as arrays scanned linearly — fine at 5,000 records (NFR02);
+candidates as arrays scanned linearly, fine at 5,000 records (NFR02);
 result objects `{ itemId, score, reasons[] }`. A small Jeff-approved
-synonym `Map` may expand terms — only if needed for agreed acceptance
+synonym `Map` may expand terms, only if needed for agreed acceptance
 queries. This is keyword relevance, not language understanding.
 
 ## 3. Reports (F09)
@@ -81,7 +81,7 @@ dates displayed with consistent boundary translation.
 Transition table (`Map<from, Set<to>>` + per-edge guard predicates):
 guards enforce "solution summary required", "closure reason required",
 "reopen clears archived". Guards return either the appended history
-entry or a rejection reason — the DB layer wraps status+history in **one
+entry or a rejection reason; the DB layer wraps status+history in **one
 transaction**.
 
 ## 5. Storage structures
@@ -89,9 +89,9 @@ transaction**.
 - Relational tables: Customers, Contacts, Products, Items (solution
   fields on Items), StatusHistory, ItemLinks, Settings (vocabularies),
   SchemaMigrations.
-- Tags: validated JSON array column initially — documented compromise;
+- Tags: validated JSON array column initially, documented compromise;
   a Tags table is the upgrade path if tag queries outgrow it.
 - IDs: `CUS-0001` / `ITM-0042` style text keys, never reused.
 - Derived values (priority, queue membership, statistics, similarity)
-  are **calculated, not stored as truth** — rule changes never
+  are **calculated, not stored as truth**: rule changes never
   invalidate data.

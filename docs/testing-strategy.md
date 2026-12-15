@@ -1,4 +1,4 @@
-# Testing Strategy — JJ SupportDesk
+# Testing Strategy: JJ SupportDesk
 
 ## Levels
 
@@ -15,23 +15,23 @@
 | Deployment/recovery | Clean install, update preserving data, backup restore, uninstall behaviour | Versioned install/recovery record |
 | Regression | Affected tests after each fix; full gates before release | CI links + summary |
 
-## Targets (proposed — revisit after Sprint-1 measurement, D6)
+## Targets (proposed; revisit after Sprint-1 measurement, D6)
 
 - Filtered search/queue < **1 s** on the agreed 5,000-item fixture.
 - Cold start < **5 s** on Jeff's agreed machine.
 - ≥ **80% branch coverage** on core business-logic modules, with
-  justified exclusions — acceptance-critical rules get explicit tests
+  justified exclusions; acceptance-critical rules get explicit tests
   regardless of the percentage. No fixed test-count target, no
   meaningless tests.
 
 ## Practices
 
 - **TDD where it pays:** write search/priority/lifecycle tests *before*
-  the code (initiation §11 suggests it) — the algorithms are the heart.
+  the code (initiation §11 suggests it); the algorithms are the heart.
 - Fixtures are **synthetic only** (built from Jeff's fictional
   `sample-data.json` shapes, not real customers).
 - Tests run in CI on every PR; `npm test` must rebuild better-sqlite3
-  for host Node (separate from the Electron build — see CI guide).
+  for host Node (separate from the Electron build, see CI guide).
 - Every defect gets: reproduction → root cause → fix → regression test →
   retro mention where instructive.
 - Determinism: inject the clock; seed RNG; stable ordering assertions.

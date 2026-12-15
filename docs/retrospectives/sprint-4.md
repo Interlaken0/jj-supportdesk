@@ -1,9 +1,9 @@
 # Sprint 4 Retrospective + Final Reflection
 
-**Dates:** 1–5 Feb 2027 (Week 7 — completion sprint)
+**Dates:** 1–5 Feb 2027 (Week 7, completion sprint)
 **Sprint goal:** Accepted, installed, documented, handed-over product.
 
-> Suggested prompt: **acceptance and handover** — what did UAT actually
+> Suggested prompt: **acceptance and handover**: what did UAT actually
 > reveal, and would Jeff's first week alone have worked?
 
 ## Goal vs actual outcome

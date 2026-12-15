@@ -12,9 +12,9 @@ unable to reach arbitrary channels, SQL, file paths or the network.
 
 ## Options considered
 
-- **Narrow preload API + validated IPC** — chosen.
-- **Permissive `ipcRenderer` passthrough** — convenient but exposes everything.
-- **nodeIntegration on / contextIsolation off** — simplest to write, worst for security. Rejected outright.
+- **Narrow preload API + validated IPC**: chosen.
+- **Permissive `ipcRenderer` passthrough**: convenient but exposes everything.
+- **nodeIntegration on / contextIsolation off**: simplest to write, worst for security. Rejected outright.
 
 ## Decision
 
@@ -25,7 +25,7 @@ unable to reach arbitrary channels, SQL, file paths or the network.
   owns SQL, files and dialogs.
 - Restrictive CSP; plain-text rendering only (no `dangerouslySetInnerHTML`);
   no navigation to external content; deny unneeded windows/permissions.
-- Release loads packaged local assets — no production HTTP server.
+- Release loads packaged local assets, with no production HTTP server.
 
 ## Reasons
 
@@ -37,7 +37,7 @@ import files); the boundary is where validation lives.
 
 - Positive: renderer compromise can't reach data/OS directly; clear,
   testable boundary (handlers unit-testable without the UI).
-- Negative: every operation needs an explicit bridge method — a little
+- Negative: every operation needs an explicit bridge method, a little
   boilerplate; kept small by grouping related ops.
 
 ## Security & testing implications

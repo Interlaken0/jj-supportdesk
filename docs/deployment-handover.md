@@ -1,4 +1,4 @@
-# Deployment & Handover — JJ SupportDesk
+# Deployment & Handover: JJ SupportDesk
 
 ## Packaging
 
@@ -23,13 +23,13 @@
 
 Manual versioned updates only (no auto-update, ADR-006). An upgrade
 must preserve data (UAT13). Rollback = previous installer + a
-matching-schema backup restore — documented in the recovery guide.
+matching-schema backup restore, documented in the recovery guide.
 
 ## Handover walkthrough (agenda + evidence)
 
 30–45 min with Jeff covering: daily use · queue/priority behaviour ·
 search tips · backup + restore drill (incl. USB copy) · updates · where
-docs live. File brief notes + date here — they're the training evidence.
+docs live. File brief notes + date here; they're the training evidence.
 
 - Date / attendees:
 - Topics covered / questions raised:
@@ -39,13 +39,13 @@ docs live. File brief notes + date here — they're the training evidence.
 
 Jeff owns maintenance after handover (D13). Agreed arrangement for
 dependencies/defects: _record here._ Keep `README.md` commands,
-`docs/database/schema.md` and ADRs current — they *are* the maintenance
+`docs/database/schema.md` and ADRs current; they *are* the maintenance
 manual.
 
 ## Recovery guide summary (full detail: `security-privacy.md` §4)
 
 Daily auto-backup + pre-restore/pre-migration backup via the SQLite
-backup API; periodic copies to Jeff's USB drive (D10 — drive/location/
+backup API; periodic copies to Jeff's USB drive (D10: drive/location/
 retention recorded in ADR-007); restore = validate → preview → confirm
 → atomic commit; older backups re-apply recorded privacy removals;
 downgrade needs matching-schema restore.

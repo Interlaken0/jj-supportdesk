@@ -13,14 +13,14 @@ trust within a fixed 7-week window.
 
 ## Options considered
 
-- **Weighted keyword/tag scoring + manual links** — chosen.
-- **Automatic similarity detection (e.g. Jaccard suggestions)** — deferred backlog item; tuning + false-positive UX costs scope.
-- **Semantic/AI search** — excluded: offline constraint, dependency weight, unexplainable results, scope.
+- **Weighted keyword/tag scoring + manual links**: chosen.
+- **Automatic similarity detection (e.g. Jaccard suggestions)**: deferred backlog item; tuning + false-positive UX costs scope.
+- **Semantic/AI search**: excluded: offline constraint, dependency weight, unexplainable results, scope.
 
 ## Decision
 
 - **Search:** normalise case/punctuation; score per field with visible
-  weights — tags ×4, title ×3, solution ×2, description ×1 — restricted
+  weights (tags ×4, title ×3, solution ×2, description ×1), restricted
   by product/category filters; stable deterministic tie-break; optional
   small Jeff-approved synonym list only if needed for agreed acceptance
   queries. Results always show **match reasons**.
@@ -43,7 +43,7 @@ unit-testable with a frozen clock.
 
 - Positive: predictable, tunable, demonstrable acceptance (top-3
   retrieval on agreed queries); directly testable and demonstrable.
-- Negative: no fuzzy/semantic matching — genuinely different wordings
+- Negative: no fuzzy/semantic matching: genuinely different wordings
   may miss; mitigated by tags + the optional synonym list.
 - Clock is injected so age logic is deterministic under test.
 

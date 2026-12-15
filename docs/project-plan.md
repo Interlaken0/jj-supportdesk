@@ -9,11 +9,11 @@ JJ SupportDesk is an offline Windows desktop app I'm building for JJ Confederati
 **Developer:** Greg Schaerer, Level 4 Software Developer Apprentice  
 **Employer, product owner, mentor and primary user:** Jeff Evemy (JJ Confederation Ltd)  
 **Duration:** Seven active working weeks; three two-working-week sprints plus a one-working-week completion sprint; 112 hours at 16 hours per active week  
-**Schedule:** Monday 14 December 2026 to Friday 5 February 2027 — Monday–Friday development only; Christmas break Monday 21 to Sunday 27 December 2026; no development Friday 1 January 2027  
+**Schedule:** Monday 14 December 2026 to Friday 5 February 2027. Monday–Friday development only; Christmas break Monday 21 to Sunday 27 December 2026; no development Friday 1 January 2027  
 **Method:** Agile software development lifecycle (SDLC), delivered using Scrumban and Trello  
 **Document version:** 1.5, 10 December 2026 (revised working schedule)  
 **Decision status:** Greg reports that Jeff has approved the scope reduction, and that the tutor/EPA assessor has given the project the go-ahead (recorded 10 December 2026). The detailed rules, estimates, personas, stories and acceptance targets below form the delivery baseline. Working and sprint dates are fixed by the revised schedule of 10 December 2026 (section 10). Section 17 records Jeff's decisions, confirmed on 14 October 2026.
-**Delivery window:** agreed with Jeff — the plan below is the working baseline for delivery.
+**Delivery window:** agreed with Jeff; the plan below is the working baseline for delivery.
 
 > Evidence integrity: the personas and scenarios are realistic planning examples, written in a stakeholder-ready style. They are not records of interviews, quotations, completed meetings or customer research. Approval of the reduction does not imply that every detail below has already been approved. Record actual decisions and sign-offs as they happen.
 
@@ -42,7 +42,7 @@ Do not claim a percentage time saving without measurements. If a before/after co
 - Record issues, lifecycle history and confirmed solutions so previous fixes can be retrieved through search.
 - Provide validated backup, restore and controlled privacy operations so information can be recovered and handled responsibly.
 - Produce a tested NSIS-installed release, user and maintenance documentation and Jeff's recorded acceptance.
-- Maintain traceable, honest evidence across the SDLC mapped to all 38 KSBs, including gaps.
+- Maintain honest evidence across the SDLC mapped to all 38 KSBs, including gaps.
 
 ### Assumptions
 
@@ -54,7 +54,7 @@ Do not claim a percentage time saving without measurements. If a before/after co
 - Jeff's original data model and supplied sample JSON are the starting point for the schema, with reductions documented.
 - GitHub and Trello accounts are assumed available within their plan limits; confirm Actions minutes, storage and branch-rule features.
 - Personas and scenarios in this document are planning devices, not interview records or research findings.
-- A real non-technical reviewer (Jackie — confirmed by Jeff 11 Dec 2026, usability session w/c 25 Jan 2027) is planned for usability and collaboration evidence; if that falls through, usability evidence is limited to Jeff's use and documented observations.
+- A real non-technical reviewer (Jackie, confirmed by Jeff 11 Dec 2026, usability session w/c 25 Jan 2027) is planned for usability and collaboration evidence; if that falls through, usability evidence is limited to Jeff's use and documented observations.
 - Tooling is open source or already licensed; the only anticipated external cost is optional installer signing, confirmed at kick-off.
 
 ## 2. Minimum release scope
@@ -144,7 +144,7 @@ These are design personas, not evidence of completed interviews.
 | Persona | Role and needs | Design consequence |
 |---|---|---|
 | P01: Jeff, technical owner and support lead | An experienced solo developer switching between engineering and customer support. Needs quick capture, confidence in saved information and fast retrieval. | Few compulsory fields, visible priorities, concise history, offline operation |
-| P02: Greg, developer and maintainer | Sole developer responsible for implementation, testing and handover alongside apprenticeship evidence. Needs understandable code and repeatable releases. | Small modules, automated tests, decision records and traceability |
+| P02: Greg, developer and maintainer | Sole developer responsible for implementation, testing and handover alongside apprenticeship evidence. Needs understandable code and repeatable releases. | Small modules, automated tests and decision records |
 | P03: Alex, fictional engineering customer | Reports a software problem by email or phone and expects a useful response without repeated explanation. Does not use the app directly. | Record symptoms and the confirmed solution; minimise copied personal information |
 | P04: Jackie (confirmed 11 Dec 2026), non-technical reviewer | Checks whether a basic task can be understood without developer terminology. Usability session w/c 25 Jan 2027. | Plain-English labels, keyboard navigation, clear errors; provides usability and collaboration evidence once the reviewer participates |
 
@@ -252,7 +252,7 @@ Adopt the ideas in Jeff's original data model, documenting reductions and the JS
 
 A relational database stores structured records in tables with a defined schema, enforces relationships through foreign keys and guarantees multi-step changes through ACID transactions. That fits this project: issues, customers, products, contacts, history and links are connected records whose consistency matters; for example, a status change and its history entry must save together or not at all.
 
-Non-relational databases organise data differently to suit other access patterns. Document stores (such as MongoDB) keep flexible JSON-like documents, suiting variable record shapes but enforcing relationships more weakly. Key-value stores (such as Redis) give very fast lookups by a single key but little structure. Column-family stores (such as Cassandra) optimise very large write volumes. Graph databases (such as Neo4j) treat relationships as first-class edges for highly connected data. These trade schema enforcement for flexibility or scale, advantages this single-user offline application does not need.
+Non-relational databases organise data differently to suit other access patterns. Document stores (such as MongoDB) keep flexible JSON-like documents, suiting variable record shapes but enforcing relationships more weakly. Key-value stores (such as Redis) give fast lookups by a single key but little structure. Column-family stores (such as Cassandra) optimise large write volumes. Graph databases (such as Neo4j) treat relationships as first-class edges for highly connected data. These trade schema enforcement for flexibility or scale, advantages this single-user offline application does not need.
 
 A plain JSON file is a file format, not a non-relational database: it has no indexed queries, no transactions and no integrity constraints. This project's JSON and CSV outputs are interchange formats for export and backup, not the database itself. SQLite was chosen because the data is genuinely relational and a single embedded file suits an offline desktop application; ADR-003 records the alternatives considered.
 
@@ -279,7 +279,7 @@ flowchart LR
     J["Jeff (user)"] -->|"Issue, customer and product details"| P1["Capture and validate"]
     J -->|"Filters, queries and decisions"| P2["Queue, search and reports"]
     J -->|"Backup and privacy requests"| P3["Backup, restore and privacy"]
-    A["Customer report (reached via Jeff)"] -.->|"Symptoms and outcome"| P1
+    A["Customer report (via Jeff)"] -.->|"Symptoms and outcome"| P1
     P1 -->|"Validated records"| D1[("SQLite: items, history, links")]
     D1 --> P2
     P2 -->|"Priorities, results and figures"| J
@@ -353,7 +353,7 @@ Lists: Backlog, Ready, In Progress, Review/Test, Jeff Review/UAT, Done. Use a Bl
 
 ### Cadence
 
-Sprint planning: 30 minutes with Jeff. Weekly review: 15 minutes, combined with sprint review where appropriate. Sprint review: 30 minutes at each sprint boundary. Retrospective: 20 minutes, with a short self-review plus Jeff's input where available. Greg makes a brief board update each working day; urgent blockers are raised promptly. Greg sends Jeff a short written update each working week (email — none during the Christmas break) and an emailed milestone report at each sprint boundary, kept in `docs/milestone-reports/`; Jeff's answers are recorded verbatim in `docs/open-questions-jeff.md`.
+Sprint planning: 30 minutes with Jeff. Weekly review: 15 minutes, combined with sprint review where appropriate. Sprint review: 30 minutes at each sprint boundary. Retrospective: 20 minutes, with a short self-review plus Jeff's input where available. Greg makes a brief board update each working day; urgent blockers are raised promptly. Greg sends Jeff a short written update each working week (email; none during the Christmas break) and an emailed milestone report at each sprint boundary, kept in `docs/milestone-reports/`; Jeff's answers are recorded verbatim in `docs/open-questions-jeff.md`.
 
 These meetings are included in the capacity below, not additional hours.
 
@@ -387,14 +387,14 @@ The full working strategy document is `AGILE_SDLC_STRATEGY.md` at the repository
 
 ## 10. Four-sprint delivery plan
 
-Seven active working weeks of 16 hours each — 112 hours total including contingency. Development is Monday to Friday only: no weekend work, no work during the Christmas break (Monday 21 to Sunday 27 December 2026) and no work on New Year's Day (Friday 1 January 2027). The shortened Week 2 (Monday 28 to Thursday 31 December, four working days) retains its full 16-hour allocation. Working dates are fixed by the revised schedule of 10 December 2026 — assign Trello deadlines against the dates below and record planned hours separately from actual hours worked.
+Seven active working weeks of 16 hours each, 112 hours total including contingency. Development is Monday to Friday only: no weekend work, no work during the Christmas break (Monday 21 to Sunday 27 December 2026) and no work on New Year's Day (Friday 1 January 2027). The shortened Week 2 (Monday 28 to Thursday 31 December, four working days) retains its full 16-hour allocation. Working dates are fixed by the revised schedule of 10 December 2026. Assign Trello deadlines against the dates below and record planned hours separately from actual hours worked.
 
 | Sprint | Dates | Goal and activities | Planned allocation | Exit evidence |
 |---|---|---|---|---|
 | **1: Weeks 1-2** | 14–18 Dec + 28–31 Dec 2026 (Christmas break 21–27 Dec between) | Project initiation; stakeholder requirements; stories and acceptance criteria; UI/UX design, wireframes and design system; architecture, technical specifications and database design; ADRs; risk; Trello backlog and workflow preparation; then application structure, Electron/React foundations, reusable UI components, navigation, themes, secure IPC, SQLite, initial installer, test configuration, Git/GitHub and CI/CD foundations | Requirements/design 12h; app/data/build foundations 11h; tests/docs/review 5h; reserve 4h | Baseline documents; secured app shell + IPC; schema and migrations; themes persist; installer spike; green CI; ADRs |
 | **2: Weeks 3-4** | 4–15 Jan 2027 | Customer/product records; issue capture; lifecycle and status-transition validation; transactional history; prioritisation; work queue; solutions; reopening; manual issue linking; data integrity; UI/UX refinement; unit/integration/functional testing; defect resolution; stakeholder review | Refinement 2h; implementation 18h; tests/docs/review 8h; reserve 4h | Persisted issue after restart; valid/invalid transition tests; demonstrated lifecycle; reviewed queue rules |
 | **3: Weeks 5-6** | 18–29 Jan 2027 | Weighted search, ranking and result presentation; reports and CSV export; algorithm evaluation and search-accuracy/performance testing; backup, validated restore, personal-data controls; integration, security, accessibility and recovery testing; performance optimisation; UAT scripts finalised and dry run pulled forward from the completion week; feature freeze | Refinement 2h; implementation 16h; tests/docs/review 10h; reserve 4h | Search cases, hand-checked figures, safe restore and privacy test; release candidate and UAT-ready checklist |
-| **4: Week 7 — completion sprint** | 1–5 Feb 2027 | Regression/system/installed-app testing; installer verification; UAT with Jeff; final defect correction and UI/UX, accessibility, security and performance verification; release; deployment; user and maintenance documentation; handover; final evaluation and retrospective | Checks/UAT 6h; essential corrections 3h; release/docs/evidence 3h; reserve 4h | Accepted tested build, installer, recovery rehearsal, sign-off and final reflection |
+| **4: Week 7, completion sprint** | 1–5 Feb 2027 | Regression/system/installed-app testing; installer verification; UAT with Jeff; final defect correction and UI/UX, accessibility, security and performance verification; release; deployment; user and maintenance documentation; handover; final evaluation and retrospective | Checks/UAT 6h; essential corrections 3h; release/docs/evidence 3h; reserve 4h | Accepted tested build, installer, recovery rehearsal, sign-off and final reflection |
 
 These are planning estimates, not guaranteed delivery. At every review, compare remaining work with capacity. If insufficient, agree a reduction before committing more work; do not rely on unpaid extra hours.
 
@@ -549,7 +549,7 @@ Include a short handover walkthrough for Jeff covering daily use, backup and res
 
 ## 15. Documentation and assessor evidence
 
-The strongest evidence is concise, accurate and traceable to actual work. No document format guarantees an EPA result. Avoid producing documents solely to increase volume.
+The strongest evidence is concise, accurate and verifiable against actual work. No document format guarantees an EPA result. Avoid producing documents solely to increase volume.
 
 | File | Content and purpose |
 |---|---|
@@ -572,7 +572,7 @@ The strongest evidence is concise, accurate and traceable to actual work. No doc
 
 Use Mermaid for architecture, lifecycle/workflow, database relationships and a small CI decision diagram only where it improves understanding. Keep diagrams aligned with implementation.
 
-Traceability example, initially a template: **US03 -> Trello card -> PR/commit -> lifecycle test -> result -> UAT05 -> S4/S7/S12/S16**. Insert actual links later.
+Evidence linkage example: **US03 -> Trello card -> PR/commit -> lifecycle test -> result -> UAT05 -> S4/S7/S12/S16**. Insert actual links later.
 
 ### Initial ADR backlog
 
@@ -643,7 +643,7 @@ Mapping uses the supplied S1-S17, K1-K12 and B1-B9 list. These are opportunities
 | B8 | Business questions, observations, suggestions and measured improvements |
 | B9 | Learning applied to the project and evaluated in CPD/reflection |
 
-**Evidence limitations:** Jeff's several responsibilities do not by themselves demonstrate a wide range of people. A real non-technical reviewer (Jackie — confirmed by Jeff 11 Dec 2026, session w/c 25 Jan 2027) is planned for usability and collaboration evidence; tutor, assessor and other genuine workplace contact remains relevant for B4/B7. Fictional personas do not count as collaboration. An appendix describing database theory supports explanation but does not replace demonstrated understanding. Do not invent defects, feedback, meetings or results.
+**Evidence limitations:** Jeff's several responsibilities do not by themselves demonstrate a wide range of people. A real non-technical reviewer (Jackie, confirmed by Jeff 11 Dec 2026, session w/c 25 Jan 2027) is planned for usability and collaboration evidence; tutor, assessor and other genuine workplace contact remains relevant for B4/B7. Fictional personas do not count as collaboration. An appendix describing database theory supports explanation but does not replace demonstrated understanding. Do not invent defects, feedback, meetings or results.
 
 ## 17. Risks, decisions and completion
 
@@ -657,7 +657,7 @@ Mapping uses the supplied S1-S17, K1-K12 and B1-B9 list. These are opportunities
 | Pipeline or account limitations | Confirm minutes, permissions and signing arrangements; keep reproducible local scripts |
 | Data loss | Transactions, consistent backups and demonstrated recovery |
 | Visual polish consumes testing time | Use a small design system; essential accessibility first; no decorative feature expansion |
-| Evidence gaps appear late | Update traceability and KSB map at each review |
+| Evidence gaps appear late | Update evidence docs and the KSB map at each review |
 
 ### Decisions Jeff is asked to confirm
 
@@ -668,7 +668,7 @@ Jeff's answers were received and recorded on 14 October 2026 and appear below ea
 - D1: Working dates, weekly capacity and final handover date (sections 1 and 10). Set after project approval.
   - Why: sprints cannot be scheduled without agreed dates and Jeff's review availability; the handover must fit the apprenticeship timetable.
   - Jeff's decision (14 October 2026): OK to set after project approvals.
-  - Update (10 December 2026): dates are now fixed by the revised schedule — Monday 14 December 2026 to Friday 5 February 2027, Monday–Friday only, 16 hours per active week; Christmas break 21–27 December 2026; no development Friday 1 January 2027. Jeff's review availability and the Week-7 UAT slot remain to be confirmed (Q1/Q4).
+  - Update (10 December 2026): dates are now fixed by the revised schedule: Monday 14 December 2026 to Friday 5 February 2027, Monday–Friday only, 16 hours per active week; Christmas break 21–27 December 2026; no development Friday 1 January 2027. Jeff's review availability and the Week-7 UAT slot remain to be confirmed (Q1/Q4).
 - D2: Windows architecture and the agreed test machine (sections 1 and 14).
   - Why: the installer is built for Jeff's PC; x64 is the assumed default and a real machine is needed for UAT.
   - Jeff's decision (14 October 2026): Yes to x64 and the agreed test machine.
@@ -704,7 +704,7 @@ Jeff's answers were received and recorded on 14 October 2026 and appear below ea
 - D10: Backup location, retention and approved separate-device copy (section 12).
   - Why: the mechanism works regardless; agreeing a separate-device location protects against disk loss.
   - Jeff's decision (14 October 2026): OK, a system will be provided: an external USB drive.
-  - Update (11 December 2026): arrangement agreed (Q2) — "stick kept away from the PC, weekly copy, last 4 kept." Recorded in ADR-007 and the recovery guide.
+  - Update (11 December 2026): arrangement agreed (Q2): "stick kept away from the PC, weekly copy, last 4 kept." Recorded in ADR-007 and the recovery guide.
 
 **Release and acceptance**
 
@@ -768,7 +768,7 @@ This appendix maps the required portfolio headings to this plan and lists the ev
 
 - Guidelines and assumptions: sections 1 (assumptions) and 8. Evidence: design decisions and ADRs.
 - Prototyping and wireframes: Sprint 1 activities (section 10). Evidence: wireframes, spike outcomes and screenshots.
-- User stories: section 5. Evidence: the final agreed story set with traceability links.
+- User stories: section 5. Evidence: the final agreed story set with links to cards and UAT results.
 - Data flow and logic diagrams: sections 6 and 7. Evidence: diagrams updated to match the implementation.
 
 **Development**
@@ -802,5 +802,5 @@ This appendix maps the required portfolio headings to this plan and lists the ev
 
 - What went well, what could have gone better and what to do differently: retrospective template (section 15). Evidence: four sprint retrospectives and the final reflection.
 
-Items not yet produced (wireframes, test results, the installed product and Jeff's feedback) are scheduled deliverables, not gaps. Remaining weaknesses to resolve as the project runs: confirming GitHub and Trello account limits; and the NFR targets, which remain proposed until measured. (Reviewer confirmed — Jackie, w/c 25 Jan 2027; USB arrangement agreed 11 Dec 2026.)
+Items not yet produced (wireframes, test results, the installed product and Jeff's feedback) are scheduled deliverables, not gaps. Remaining weaknesses to resolve as the project runs: confirming GitHub and Trello account limits; and the NFR targets, which remain proposed until measured. (Reviewer confirmed: Jackie, w/c 25 Jan 2027; USB arrangement agreed 11 Dec 2026.)
 

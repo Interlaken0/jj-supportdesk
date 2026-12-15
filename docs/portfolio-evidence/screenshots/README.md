@@ -1,4 +1,4 @@
-# Screenshots library — naming convention
+# Screenshots library: naming convention
 
 One flat folder, kebab-case names, prefix = category:
 

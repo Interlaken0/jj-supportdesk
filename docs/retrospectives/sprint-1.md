@@ -3,7 +3,7 @@
 **Dates:** 14–18 Dec + 28–31 Dec 2026 (Weeks 1–2; Christmas break 21–27 Dec)
 **Sprint goal:** Confirm baseline; requirements, wireframes, architecture and decisions documented; app shell + SQLite + CI foundations; early packaged installer.
 
-> Fill this in at the sprint boundary — honest, dated, no invented
+> Fill this in at the sprint boundary: honest, dated, no invented
 > results. Suggested prompt for this sprint: **packaging assumptions**.
 
 ## Goal vs actual outcome

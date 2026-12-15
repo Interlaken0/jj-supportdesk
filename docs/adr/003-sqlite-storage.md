@@ -12,16 +12,16 @@ The app is single-user, offline, and must export/restore reliably.
 
 ## Options considered
 
-- **SQLite via better-sqlite3** — embedded, transactional, relational, single file.
-- **JSON file** — a file format, not a database: no indexed queries, transactions or integrity constraints. (JSON remains our *interchange* format for export/backup, not the store.)
-- **Document store (e.g. MongoDB-style)** — flexible schema but weak relationship enforcement; needs a server — wrong fit.
-- **Key-value / column-family / graph stores** — optimise for patterns this app doesn't have.
-- **LocalStorage/IndexedDB only** — renderer-side, weaker integrity, awkward backup.
+- **SQLite via better-sqlite3**: embedded, transactional, relational, single file.
+- **JSON file**: a file format, not a database: no indexed queries, transactions or integrity constraints. (JSON remains our *interchange* format for export/backup, not the store.)
+- **Document store (e.g. MongoDB-style)**: flexible schema but weak relationship enforcement; needs a server, wrong fit.
+- **Key-value / column-family / graph stores**: optimise for patterns this app doesn't have.
+- **LocalStorage/IndexedDB only**: renderer-side, weaker integrity, awkward backup.
 
 ## Decision
 
 SQLite through better-sqlite3, accessed only from the **main process**
-behind a small storage module (`save/load/list/find`-style interface —
+behind a small storage module (`save/load/list/find`-style interface,
 initiation principle 6). Migration-based schema with a
 `SchemaMigrations` table; foreign keys + constraints + transactions;
 WAL mode. Data file lives under the Windows user app-data location,
@@ -36,7 +36,7 @@ real temporary database.
 ## Consequences
 
 - Positive: ACID guarantees for multi-step writes; easy file backup
-  (SQLite backup API — not blind file copy); portable.
+  (SQLite backup API, not blind file copy); portable.
 - Negative: native module → rebuild for Electron packaging (handled per
   ADR-002 / CI guide); single-writer (fine for one user).
 - JSON-to-SQLite mapping from Jeff's `data-model.md` is documented in
@@ -52,5 +52,4 @@ version/schema/references before committing atomically.
 
 ## Links
 
-- `docs/project-plan.md` §6 (relational vs non-relational discussion —
-  §6) · `data-model.md` · better-sqlite3 docs [R10]
+- `docs/project-plan.md` §6 (relational vs non-relational discussion) · `data-model.md` · better-sqlite3 docs [R10]

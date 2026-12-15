@@ -1,4 +1,4 @@
-# Workflow — how a customer report becomes reusable knowledge
+# Workflow: how a customer report becomes reusable knowledge
 
 **Owner:** Greg; business rules reviewed by Jeff.
 **Inputs:** manually entered issue + customer/product references.
@@ -31,7 +31,7 @@ flowchart TD
 
 | From | To | Condition |
 |------|----|-----------|
-| New | Investigating | — |
+| New | Investigating | none |
 | New | Solution Found | answer already known |
 | New | Closed | exceptional reason only: duplicate, off-topic, withdrawn, no action required |
 | Investigating | Solution Found | `solution.summary` required |
@@ -42,7 +42,7 @@ flowchart TD
 | Resolved | Investigating | reopen |
 | Closed | Investigating | reopen; clears `archived` |
 
-Every move appends `{ at, from, to, by, note }` to history — append-only.
+Every move appends `{ at, from, to, by, note }` to history (append-only).
 Closing hides from the active queue; it never erases. Exceptional
 closures record their reason alongside the transition.
 

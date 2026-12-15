@@ -3,7 +3,7 @@
 **Dates:** 4–15 Jan 2027 (Weeks 3–4)
 **Sprint goal:** Customer/product records and issue capture working end to end; validated lifecycle with transactional history; prioritised, filterable, explainable queue; solutions and manual links.
 
-> Suggested prompt: **workflow clarity** — were the lifecycle rules as
+> Suggested prompt: **workflow clarity**: were the lifecycle rules as
 > clear in code as on paper?
 
 ## Goal vs actual outcome

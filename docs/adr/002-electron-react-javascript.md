@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed (accepted in principle, D14) — record **exact verified
+Proposed (accepted in principle, D14). Record **exact verified
 versions** here once the Sprint-1 compatibility check completes.
 
 ## Context
@@ -12,11 +12,11 @@ one setup file, maintainable by Jeff, built by a solo dev in 7 working weeks.
 
 ## Options considered
 
-- **Electron + React (JS/JSX) + electron-vite + better-sqlite3 + Vitest** — chosen.
-- **TypeScript variant** — adds a compile step and type-safety benefits, but also config surface, native-module typing friction, and a second language for Jeff to maintain.
-- **Plain local web app (Node + HTML/JS)** — lighter, but weaker desktop packaging/install story.
-- **Tauri** — smaller bundles, but Rust toolchain learning cost in a fixed window.
-- **Python/.NET desktop** — away from my JS strength and Jeff's maintenance comfort.
+- **Electron + React (JS/JSX) + electron-vite + better-sqlite3 + Vitest**: chosen.
+- **TypeScript variant**: adds a compile step and type-safety benefits, but also config surface, native-module typing friction, and a second language for Jeff to maintain.
+- **Plain local web app (Node + HTML/JS)**: lighter, but weaker desktop packaging/install story.
+- **Tauri**: smaller bundles, but Rust toolchain learning cost in a fixed window.
+- **Python/.NET desktop**: away from my JS strength and Jeff's maintenance comfort.
 
 ## Decision
 
@@ -36,10 +36,10 @@ trade-off.
 ## Consequences
 
 - Positive: fast iteration, one language, proven packaging path.
-- Negative: Chromium bundle size/memory; no static type checking —
+- Negative: Chromium bundle size/memory; no static type checking,
   mitigated by Zod boundary validation + tests; native module rebuild
   needed for Electron vs host Node (rebuild steps kept separate; the
-  Sprint-1 installer spike de-risks this early — R2).
+  Sprint-1 installer spike de-risks this early, R2).
 - Exact versions: _fill in after Sprint-1 verification; mirror lockfile._
 
 ## Security & testing implications

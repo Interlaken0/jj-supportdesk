@@ -1,4 +1,4 @@
-# UAT Scripts — JJ SupportDesk
+# UAT Scripts: JJ SupportDesk
 
 Synthetic records only. Greg prepares the build + evidence sheet; **Jeff
 performs the tasks.** For each test record: expected result · actual
@@ -28,10 +28,10 @@ result · pass/fail · defect ID · retest date. Screenshots →
 No open critical/high security defect · no data-loss defect · no blocked
 core workflow. Minor known defects need Jeff's recorded acceptance + a
 follow-up card. Changed behaviour is retested. Approval applies to the
-identified build — not a later untested rebuild.
+identified build, not a later untested rebuild.
 
 ## Sign-off record
 
-Completed in the dedicated record: **`docs/uat-signoff.md`** — build
+Completed in the dedicated record **`docs/uat-signoff.md`**: build
 identity, per-test results, accepted limitations, decision and Jeff's
 dated confirmation. Nothing is filled in until the tests actually run.

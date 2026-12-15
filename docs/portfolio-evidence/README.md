@@ -1,4 +1,4 @@
-# Portfolio Evidence — JJ SupportDesk
+# Portfolio Evidence: JJ SupportDesk
 
 Numbered evidence documents, written **as each area completes** (not in
 the final week), each linking real artefacts: commits, PRs, CI runs, screenshots
@@ -16,11 +16,11 @@ in `screenshots/`, UAT records.
 
 ## Screenshot library
 
-All images in `screenshots/` — see `screenshots/README.md` for the
+All images in `screenshots/`: see `screenshots/README.md` for the
 naming convention. UAT-specific shots live in `docs/uat/evidence/`.
 
 ## Portfolio section → plan section cross-check
 
 The approved plan's §19 maps portfolio headings (Context, Planning,
 Design, Development, Testing, Deployment, Maintenance, Results,
-Reflection) to evidence sources — review it at each sprint boundary.
+Reflection) to evidence sources. Review it at each sprint boundary.

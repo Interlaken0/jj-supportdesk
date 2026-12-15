@@ -1,8 +1,8 @@
-# Sprint 2 milestone report — JJ SupportDesk
+# Sprint 2 milestone report: JJ SupportDesk
 
-**Sprint:** 2 — Core application functionality (Weeks 3–4: 4–15 Jan 2027)
+**Sprint:** 2 (Core application functionality) · Weeks 3–4: 4–15 Jan 2027
 **Sprint goal:** Customer/product records and issue capture working end to end; validated lifecycle with transactional history; prioritised, filterable, explainable queue; solutions and manual links.
-**Report date:** Fri 15 Jan 2027 — sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
+**Report date:** Fri 15 Jan 2027, sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
 
 ## Done this sprint
 
@@ -25,7 +25,7 @@
 
 ## Review outcome
 
-_Jeff's decision — verbatim where possible._
+_Jeff's decision (verbatim where possible)._
 
 ## Decisions needed from you
 

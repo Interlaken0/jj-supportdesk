@@ -3,7 +3,7 @@
 **Dates:** 18–29 Jan 2027 (Weeks 5–6)
 **Sprint goal:** Search, reports + CSV, export/restore, backups, privacy ops. Feature freeze at end.
 
-> Suggested prompt: **search/recovery reliability** — did the agreed
+> Suggested prompt: **search/recovery reliability**: did the agreed
 > queries hit top-3, and did restore rehearsal expose anything?
 
 ## Goal vs actual outcome

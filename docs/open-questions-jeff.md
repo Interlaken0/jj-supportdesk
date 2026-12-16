@@ -17,6 +17,12 @@ New questions are added here as they arise during the sprints._
   criteria (US01–US13) and all are good." Meeting schedule also
   confirmed: "all dates good (subject to any unforeseen
   circumstances), and marked in my calender."
+- **16 Dec 2026 (Day 3, Sprint 1):** Jeff approved the UI/UX design
+  direction and the wireframe/mock-up brief (modern commercial style,
+  top-bar navigation retained, light + dark themes, no sidebar, no new
+  functionality). Approval confirmed by Greg on Jeff's behalf; the
+  agreed direction is documented in `requirements/wireframe.md` and
+  rendered in `design/mockups/`.
 
 ## Answered
 

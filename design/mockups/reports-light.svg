@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- ===== REPORTS · LIGHT ===== -->
+
+  <rect width="1600" height="1000" fill="#F6F7FB"/>
+
+  <!-- ============ TITLE BAR ============ -->
+  <rect width="1600" height="32" fill="#FDFDFF"/>
+  <rect x="16" y="9" width="14" height="14" rx="4" fill="#635BEE"/>
+  <path d="M20 12v6c0 1.7-1.1 2.7-2.5 2.7" stroke="#F5F6FF" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M24.5 12v9" stroke="#F5F6FF" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="38" y="21" font-size="12" font-weight="600" fill="#64748B">JJ SupportDesk</text>
+  <line x1="1484" y1="16" x2="1496" y2="16" stroke="#64748B" stroke-width="1.2"/>
+  <rect x="1524" y="11" width="10" height="10" fill="none" stroke="#64748B" stroke-width="1.2"/>
+  <line x1="1566" y1="11" x2="1576" y2="21" stroke="#64748B" stroke-width="1.2"/>
+  <line x1="1576" y1="11" x2="1566" y2="21" stroke="#64748B" stroke-width="1.2"/>
+  <line x1="0" y1="32" x2="1600" y2="32" stroke="#E2E8F0"/>
+
+  <!-- ============ TOP NAV ============ -->
+  <rect x="0" y="32" width="1600" height="56" fill="#FDFDFF"/>
+  <rect x="32" y="45" width="30" height="30" rx="8" fill="#635BEE"/>
+  <path d="M40 54v8c0 2.2-1.4 3.6-3.2 3.6" stroke="#F5F6FF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M46.5 54v12" stroke="#F5F6FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M52.5 54v12" stroke="#F5F6FF" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <text x="72" y="67" font-size="15" font-weight="700" fill="#172033" letter-spacing="-0.2">JJ SupportDesk</text>
+
+  <rect x="320" y="40" width="96" height="40" rx="9" fill="none"/>
+  <text x="368" y="65" font-size="13.5" font-weight="500" fill="#475569" text-anchor="middle">Queue</text>
+  <rect x="424" y="40" width="96" height="40" rx="9" fill="none"/>
+  <text x="472" y="65" font-size="13.5" font-weight="500" fill="#475569" text-anchor="middle">Search</text>
+  <rect x="528" y="40" width="96" height="40" rx="9" fill="#EEF2FF"/>
+  <text x="576" y="65" font-size="13.5" font-weight="700" fill="#635BEE" text-anchor="middle">Reports</text>
+
+  <circle cx="1478" cy="60" r="8" fill="none" stroke="#475569" stroke-width="1.6"/>
+  <circle cx="1478" cy="60" r="2.6" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <path d="M1478 49v3M1478 68v3M1467 60h3M1486 60h3M1470.3 52.3l2.1 2.1M1483.6 65.6l2.1 2.1M1485.7 52.3l-2.1 2.1M1472.4 65.6l-2.1 2.1" stroke="#475569" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="1496" y="65" font-size="13.5" font-weight="500" fill="#475569">Settings</text>
+  <line x1="0" y1="88" x2="1600" y2="88" stroke="#E2E8F0"/>
+
+  <!-- ============ HEADER ============ -->
+  <text x="40" y="134" font-size="26" font-weight="700" fill="#172033" letter-spacing="-0.4">Reports</text>
+  <text x="40" y="158" font-size="13.5" fill="#64748B">Support performance for the selected period. Every figure states its definition.</text>
+
+  <rect x="1170" y="104" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="1186" y="131" font-size="12.5" fill="#172033">Last 30 days</text>
+  <path d="M1344 120l5 5 5-5" stroke="#64748B" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,2)"/>
+  <rect x="1384" y="104" width="176" height="44" rx="8" fill="#635BEE"/>
+  <path d="M1418 118v10M1413.5 123.5l4.5 4.5 4.5-4.5M1413 132h10" stroke="#F5F6FF" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1440" y="131" font-size="13" font-weight="600" fill="#F5F6FF">Download CSV</text>
+
+  <!-- ============ KPI CARDS ============ -->
+  <rect x="40" y="182" width="745" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="212" font-size="11.5" font-weight="700" fill="#8A94A6" letter-spacing="0.6">OPEN ISSUES</text>
+  <text x="68" y="258" font-size="38" font-weight="700" fill="#172033">14</text>
+  <text x="132" y="258" font-size="12.5" fill="#8A94A6">currently in the queue</text>
+
+  <rect x="815" y="182" width="745" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="843" y="212" font-size="11.5" font-weight="700" fill="#8A94A6" letter-spacing="0.6">AVG TIME-TO-FIRST-RESOLUTION</text>
+  <text x="843" y="258" font-size="38" font-weight="700" fill="#172033">3.2 <tspan font-size="17" font-weight="600" fill="#64748B">days</tspan></text>
+  <text x="1000" y="258" font-size="12.5" fill="#8A94A6">first "Resolved" after creation · "Not available" when none resolved</text>
+
+  <!-- ============ CHART: BY CUSTOMER ============ -->
+  <rect x="40" y="318" width="745" height="400" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="350" font-size="16" font-weight="700" fill="#172033">Issues by customer</text>
+  <text x="68" y="370" font-size="11.5" fill="#8A94A6">open issues in period, grouped by customer</text>
+
+  <text x="68" y="416" font-size="12.5" fill="#64748B">Acme Tools</text>
+  <rect x="208" y="402" width="430" height="24" rx="6" fill="#635BEE"/>
+  <text x="650" y="419" font-size="12" font-weight="700" fill="#172033">6</text>
+  <!-- tooltip example -->
+  <rect x="560" y="350" width="150" height="36" rx="8" fill="#1E293B"/>
+  <text x="635" y="373" font-size="11.5" font-weight="600" fill="#E8EDF5" text-anchor="middle">Acme Tools · 6 issues</text>
+  <path d="M635 386l-7 9h14z" fill="#1E293B"/>
+
+  <text x="68" y="468" font-size="12.5" fill="#64748B">Northfield Pumps</text>
+  <rect x="208" y="454" width="287" height="24" rx="6" fill="#635BEE" opacity="0.75"/>
+  <text x="507" y="471" font-size="12" font-weight="700" fill="#172033">4</text>
+
+  <text x="68" y="520" font-size="12.5" fill="#64748B">Delta Marine</text>
+  <rect x="208" y="506" width="287" height="24" rx="6" fill="#635BEE" opacity="0.6"/>
+  <text x="507" y="523" font-size="12" font-weight="700" fill="#172033">4</text>
+
+  <text x="68" y="572" font-size="12.5" fill="#64748B">Westbrook Foods</text>
+  <rect x="208" y="558" width="72" height="24" rx="6" fill="#635BEE" opacity="0.45"/>
+  <text x="292" y="575" font-size="12" font-weight="700" fill="#172033">1</text>
+
+  <line x1="68" y1="600" x2="757" y2="600" stroke="#E2E8F0"/>
+  <text x="68" y="626" font-size="10.5" font-weight="700" fill="#8A94A6" letter-spacing="0.7">TABLE EQUIVALENT (screen reader)</text>
+  <text x="68" y="650" font-size="11.5" font-weight="600" fill="#64748B">Customer</text>
+  <text x="360" y="650" font-size="11.5" font-weight="600" fill="#64748B">Open issues</text>
+  <text x="68" y="672" font-size="11.5" fill="#172033">Acme Tools</text>
+  <text x="360" y="672" font-size="11.5" fill="#172033">6</text>
+  <text x="68" y="694" font-size="11.5" fill="#172033">Northfield Pumps · Delta Marine · Westbrook Foods</text>
+  <text x="360" y="694" font-size="11.5" fill="#172033">4 · 4 · 1</text>
+
+  <!-- ============ CHART: BY PRODUCT ============ -->
+  <rect x="815" y="318" width="745" height="400" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="843" y="350" font-size="16" font-weight="700" fill="#172033">Issues by product</text>
+  <text x="843" y="370" font-size="11.5" fill="#8A94A6">open issues in period, grouped by product</text>
+
+  <text x="843" y="416" font-size="12.5" fill="#64748B">Flow Bridge</text>
+  <rect x="983" y="402" width="400" height="24" rx="6" fill="#635BEE"/>
+  <text x="1395" y="419" font-size="12" font-weight="700" fill="#172033">7</text>
+
+  <text x="843" y="468" font-size="12.5" fill="#64748B">Report Builder</text>
+  <rect x="983" y="454" width="286" height="24" rx="6" fill="#635BEE" opacity="0.7"/>
+  <text x="1281" y="471" font-size="12" font-weight="700" fill="#172033">5</text>
+
+  <text x="843" y="520" font-size="12.5" fill="#64748B">Legacy Link</text>
+  <rect x="983" y="506" width="114" height="24" rx="6" fill="#635BEE" opacity="0.5"/>
+  <text x="1109" y="523" font-size="12" font-weight="700" fill="#172033">2</text>
+
+  <text x="843" y="572" font-size="12.5" fill="#64748B">Other</text>
+  <text x="983" y="575" font-size="12" fill="#8A94A6">0 — no open issues in period</text>
+
+  <line x1="843" y1="600" x2="1532" y2="600" stroke="#E2E8F0"/>
+  <text x="843" y="626" font-size="10.5" font-weight="700" fill="#8A94A6" letter-spacing="0.7">TABLE EQUIVALENT (screen reader)</text>
+  <text x="843" y="650" font-size="11.5" font-weight="600" fill="#64748B">Product</text>
+  <text x="1135" y="650" font-size="11.5" font-weight="600" fill="#64748B">Open issues</text>
+  <text x="843" y="672" font-size="11.5" fill="#172033">Flow Bridge</text>
+  <text x="1135" y="672" font-size="11.5" fill="#172033">7</text>
+  <text x="843" y="694" font-size="11.5" fill="#172033">Report Builder · Legacy Link · Other</text>
+  <text x="1135" y="694" font-size="11.5" fill="#172033">5 · 2 · 0</text>
+
+  <!-- ============ DEFINITIONS ============ -->
+  <rect x="40" y="742" width="1520" height="112" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="772" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="0.9">DEFINITIONS</text>
+  <text x="68" y="798" font-size="12.5" fill="#64748B"><tspan font-weight="600" fill="#172033">Open issues</tspan> — issues not Closed or archived at report time.</text>
+  <text x="68" y="822" font-size="12.5" fill="#64748B"><tspan font-weight="600" fill="#172033">Avg time-to-first-resolution</tspan> — mean days from creation to first "Resolved" in the period; shows "Not available" when nothing resolved.</text>
+  <text x="68" y="844" font-size="12.5" fill="#64748B"><tspan font-weight="600" fill="#172033">CSV export</tspan> — downloads exactly the figures shown on this screen.</text>
+
+  <!-- ============ EMPTY-DATA TREATMENT ============ -->
+  <rect x="40" y="878" width="1520" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-dasharray="6 5"/>
+  <text x="68" y="910" font-size="13" font-weight="600" fill="#172033">Empty-data treatment (a period with no activity)</text>
+  <text x="68" y="934" font-size="12.5" fill="#64748B">Open issues: 0 · Avg time-to-first-resolution: <tspan font-weight="600">Not available</tspan> · charts show "No issues in this period"</text>
+  <text x="68" y="954" font-size="11.5" fill="#8A94A6">CSV still exports — headers and zero rows, never a misleading figure.</text>
+</svg>

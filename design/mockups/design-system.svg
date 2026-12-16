@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- ===== JJ SUPPORTDESK · VISUAL DESIGN SYSTEM ===== -->
+
+  <rect width="1600" height="1200" fill="#F6F7FB"/>
+
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#172033" letter-spacing="-0.4">JJ SupportDesk · Visual design system</text>
+  <text x="40" y="78" font-size="13" fill="#64748B">Tokens and components for both themes — informs tokens.css (implementation is a later task).</text>
+  <text x="1560" y="52" font-size="12" fill="#8A94A6" text-anchor="end">Sprint 1 · Day 3 · Jeff-approved direction</text>
+
+  <!-- ============ COLOUR TOKENS ============ -->
+  <text x="40" y="118" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="1">COLOUR TOKENS</text>
+
+  <!-- light tokens -->
+  <rect x="40" y="132" width="745" height="176" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="64" y="160" font-size="12" font-weight="700" fill="#172033">Light theme</text>
+  <rect x="64" y="172" width="88" height="44" rx="8" fill="#F6F7FB" stroke="#E2E8F0"/>
+  <text x="64" y="232" font-size="10" fill="#64748B">app bg</text>
+  <text x="64" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#F6F7FB</text>
+  <rect x="164" y="172" width="88" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="164" y="232" font-size="10" fill="#64748B">surface</text>
+  <text x="164" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#FFFFFF</text>
+  <rect x="264" y="172" width="88" height="44" rx="8" fill="#FDFDFF" stroke="#E2E8F0"/>
+  <text x="264" y="232" font-size="10" fill="#64748B">nav surface</text>
+  <text x="264" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#FDFDFF</text>
+  <rect x="364" y="172" width="88" height="44" rx="8" fill="#635BEE"/>
+  <text x="364" y="232" font-size="10" fill="#64748B">accent</text>
+  <text x="364" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#635BEE</text>
+  <rect x="464" y="172" width="88" height="44" rx="8" fill="#172033"/>
+  <text x="464" y="232" font-size="10" fill="#64748B">primary text</text>
+  <text x="464" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#172033</text>
+  <rect x="564" y="172" width="88" height="44" rx="8" fill="#64748B"/>
+  <text x="564" y="232" font-size="10" fill="#64748B">secondary</text>
+  <text x="564" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#64748B</text>
+  <rect x="664" y="172" width="88" height="44" rx="8" fill="#E2E8F0"/>
+  <text x="664" y="232" font-size="10" fill="#64748B">border</text>
+  <text x="664" y="246" font-size="9.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">#E2E8F0</text>
+
+  <rect x="64" y="264" width="88" height="26" rx="13" fill="#DCFCE7"/>
+  <text x="108" y="281" font-size="10" font-weight="700" fill="#15803D" text-anchor="middle">#15803D</text>
+  <rect x="164" y="264" width="88" height="26" rx="13" fill="#FEF3C7"/>
+  <text x="208" y="281" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">#B45309</text>
+  <rect x="264" y="264" width="88" height="26" rx="13" fill="#FEE2E2"/>
+  <text x="308" y="281" font-size="10" font-weight="700" fill="#DC2626" text-anchor="middle">#DC2626</text>
+  <rect x="364" y="264" width="88" height="26" rx="13" fill="#DBEAFE"/>
+  <text x="408" y="281" font-size="10" font-weight="700" fill="#2563EB" text-anchor="middle">#2563EB</text>
+  <text x="464" y="281" font-size="10" fill="#8A94A6">success · warning · error · info</text>
+  <rect x="664" y="264" width="88" height="26" rx="13" fill="#EEF2FF"/>
+  <text x="708" y="281" font-size="10" font-weight="700" fill="#635BEE" text-anchor="middle">hover tint</text>
+
+  <!-- dark tokens -->
+  <rect x="815" y="132" width="745" height="176" rx="12" fill="#0D1017" stroke="#292F3D"/>
+  <text x="839" y="160" font-size="12" font-weight="700" fill="#F1F5F9">Dark theme</text>
+  <rect x="839" y="172" width="88" height="44" rx="8" fill="#0D1017" stroke="#292F3D"/>
+  <text x="839" y="232" font-size="10" fill="#A1AAB9">app bg</text>
+  <text x="839" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#0D1017</text>
+  <rect x="939" y="172" width="88" height="44" rx="8" fill="#151922" stroke="#292F3D"/>
+  <text x="939" y="232" font-size="10" fill="#A1AAB9">surface</text>
+  <text x="939" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#151922</text>
+  <rect x="1039" y="172" width="88" height="44" rx="8" fill="#10131B" stroke="#292F3D"/>
+  <text x="1039" y="232" font-size="10" fill="#A1AAB9">nav surface</text>
+  <text x="1039" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#10131B</text>
+  <rect x="1139" y="172" width="88" height="44" rx="8" fill="#8B83FF"/>
+  <text x="1139" y="232" font-size="10" fill="#A1AAB9">accent</text>
+  <text x="1139" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#8B83FF</text>
+  <rect x="1239" y="172" width="88" height="44" rx="8" fill="#F1F5F9"/>
+  <text x="1239" y="232" font-size="10" fill="#A1AAB9">primary text</text>
+  <text x="1239" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#F1F5F9</text>
+  <rect x="1339" y="172" width="88" height="44" rx="8" fill="#A1AAB9"/>
+  <text x="1339" y="232" font-size="10" fill="#A1AAB9">secondary</text>
+  <text x="1339" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#A1AAB9</text>
+  <rect x="1439" y="172" width="88" height="44" rx="8" fill="#292F3D"/>
+  <text x="1439" y="232" font-size="10" fill="#A1AAB9">border</text>
+  <text x="1439" y="246" font-size="9.5" fill="#5F6B7E" font-family="'Cascadia Mono', Consolas, monospace">#292F3D</text>
+
+  <rect x="839" y="264" width="88" height="26" rx="13" fill="#4ADE8026"/>
+  <text x="883" y="281" font-size="10" font-weight="700" fill="#4ADE80" text-anchor="middle">#4ADE80</text>
+  <rect x="939" y="264" width="88" height="26" rx="13" fill="#FBBF2426"/>
+  <text x="983" y="281" font-size="10" font-weight="700" fill="#FBBF24" text-anchor="middle">#FBBF24</text>
+  <rect x="1039" y="264" width="88" height="26" rx="13" fill="#F8717129"/>
+  <text x="1083" y="281" font-size="10" font-weight="700" fill="#F87171" text-anchor="middle">#F87171</text>
+  <rect x="1139" y="264" width="88" height="26" rx="13" fill="#60A5FA26"/>
+  <text x="1183" y="281" font-size="10" font-weight="700" fill="#60A5FA" text-anchor="middle">#60A5FA</text>
+  <text x="1239" y="281" font-size="10" fill="#5F6B7E">translucent tint backgrounds</text>
+  <rect x="1439" y="264" width="88" height="26" rx="13" fill="#8B83FF26"/>
+  <text x="1483" y="281" font-size="10" font-weight="700" fill="#8B83FF" text-anchor="middle">hover tint</text>
+
+  <!-- ============ TYPOGRAPHY ============ -->
+  <text x="40" y="348" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="1">TYPOGRAPHY — Inter, weights 400 / 500 / 600–700 · monospace for IDs</text>
+  <rect x="40" y="362" width="745" height="150" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="64" y="400" font-size="26" font-weight="700" fill="#172033" letter-spacing="-0.4">Page heading · 26–28 / 700</text>
+  <text x="64" y="434" font-size="18" font-weight="700" fill="#172033">Section heading · 18 / 600–700</text>
+  <text x="64" y="462" font-size="14" font-weight="500" fill="#172033">Body &amp; labels · 14 / 400–500</text>
+  <text x="64" y="486" font-size="12.5" fill="#64748B">Supporting text · 12–13 / 400–500</text>
+  <text x="520" y="462" font-size="12" font-weight="600" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0042 mono</text>
+  <text x="520" y="486" font-size="11" fill="#8A94A6">Cascadia Mono / Consolas</text>
+
+  <!-- ============ SPACING ============ -->
+  <rect x="815" y="362" width="745" height="150" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="839" y="392" font-size="12" font-weight="700" fill="#172033">Spacing scale — 8px base</text>
+  <rect x="839" y="408" width="4" height="14" fill="#635BEE"/>
+  <rect x="859" y="408" width="8" height="14" fill="#635BEE" opacity="0.9"/>
+  <rect x="883" y="408" width="12" height="14" fill="#635BEE" opacity="0.8"/>
+  <rect x="911" y="408" width="16" height="14" fill="#635BEE" opacity="0.7"/>
+  <rect x="943" y="408" width="24" height="14" fill="#635BEE" opacity="0.55"/>
+  <rect x="983" y="408" width="32" height="14" fill="#635BEE" opacity="0.45"/>
+  <rect x="1031" y="408" width="48" height="14" fill="#635BEE" opacity="0.35"/>
+  <text x="839" y="440" font-size="10.5" fill="#64748B">4        8           12            16            24               32                48</text>
+  <text x="839" y="472" font-size="12" fill="#64748B">Content padding 24–32 · buttons 36–40h · inputs 40h · queue rows 64h</text>
+  <text x="839" y="494" font-size="12" fill="#64748B">Radius: buttons 8 · panels 12 · badges full-round · focus ring 2px</text>
+
+  <!-- ============ BUTTONS ============ -->
+  <text x="40" y="556" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="1">BUTTONS &amp; STATES</text>
+  <rect x="40" y="570" width="745" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="592" width="120" height="40" rx="8" fill="#635BEE"/>
+  <text x="124" y="617" font-size="12.5" font-weight="600" fill="#F5F6FF" text-anchor="middle">Primary</text>
+  <rect x="196" y="592" width="120" height="40" rx="8" fill="#635BEE" opacity="0.85"/>
+  <text x="256" y="617" font-size="12.5" font-weight="600" fill="#F5F6FF" text-anchor="middle">Hover</text>
+  <rect x="328" y="592" width="120" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="388" y="617" font-size="12.5" font-weight="600" fill="#64748B" text-anchor="middle">Secondary</text>
+  <rect x="460" y="592" width="120" height="40" rx="8" fill="#DC2626"/>
+  <text x="520" y="617" font-size="12.5" font-weight="600" fill="#F5F6FF" text-anchor="middle">Destructive</text>
+  <rect x="592" y="592" width="120" height="40" rx="8" fill="#F1F3F9"/>
+  <text x="652" y="617" font-size="12.5" font-weight="600" fill="#CBD5E1" text-anchor="middle">Disabled</text>
+  <rect x="64" y="644" width="120" height="40" rx="8" fill="#635BEE" opacity="0.12" stroke="#635BEE" stroke-width="2"/>
+  <text x="124" y="669" font-size="12.5" font-weight="600" fill="#635BEE" text-anchor="middle">Focused</text>
+  <text x="196" y="669" font-size="11" fill="#8A94A6">focus = 2px accent outline, never removed</text>
+
+  <!-- ============ FORM CONTROLS ============ -->
+  <rect x="815" y="570" width="745" height="140" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="839" y="590" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="853" y="615" font-size="12.5" fill="#8A94A6">Default input</text>
+  <rect x="1051" y="590" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#635BEE" stroke-width="2"/>
+  <text x="1065" y="615" font-size="12.5" fill="#172033">Focused input</text>
+  <rect x="1263" y="590" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="1277" y="615" font-size="12.5" fill="#8A94A6">Error input</text>
+  <text x="1263" y="650" font-size="11" font-weight="500" fill="#DC2626">Inline message under the field</text>
+  <rect x="839" y="644" width="200" height="40" rx="8" fill="#F1F3F9"/>
+  <text x="853" y="669" font-size="12.5" fill="#8A94A6">Disabled</text>
+  <rect x="1051" y="644" width="200" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="1065" y="669" font-size="12.5" fill="#172033">Dropdown ▾</text>
+
+  <!-- ============ BADGES ============ -->
+  <text x="40" y="754" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="1">PRIORITY &amp; STATUS BADGES — text + colour always together</text>
+  <rect x="40" y="768" width="745" height="150" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="64" y="796" font-size="11" font-weight="700" fill="#64748B">PRIORITY</text>
+  <rect x="64" y="806" width="40" height="26" rx="13" fill="#FEE2E2"/>
+  <text x="84" y="823" font-size="12" font-weight="700" fill="#B91C1C" text-anchor="middle">P1</text>
+  <rect x="112" y="806" width="40" height="26" rx="13" fill="#FEF3C7"/>
+  <text x="132" y="823" font-size="12" font-weight="700" fill="#B45309" text-anchor="middle">P2</text>
+  <rect x="160" y="806" width="40" height="26" rx="13" fill="#DBEAFE"/>
+  <text x="180" y="823" font-size="12" font-weight="700" fill="#1D4ED8" text-anchor="middle">P3</text>
+  <rect x="208" y="806" width="40" height="26" rx="13" fill="#E2E8F0"/>
+  <text x="228" y="823" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">P4</text>
+  <text x="64" y="862" font-size="11" font-weight="700" fill="#64748B">STATUS</text>
+  <rect x="64" y="872" width="66" height="26" rx="13" fill="#DBEAFE"/>
+  <text x="97" y="889" font-size="11.5" font-weight="600" fill="#1D4ED8" text-anchor="middle">New</text>
+  <rect x="138" y="872" width="104" height="26" rx="13" fill="#FEF3C7"/>
+  <text x="190" y="889" font-size="11.5" font-weight="600" fill="#B45309" text-anchor="middle">Investigating</text>
+  <rect x="250" y="872" width="116" height="26" rx="13" fill="#EDE9FE"/>
+  <text x="308" y="889" font-size="11.5" font-weight="600" fill="#6D28D9" text-anchor="middle">Solution Found</text>
+  <rect x="374" y="872" width="84" height="26" rx="13" fill="#DCFCE7"/>
+  <text x="416" y="889" font-size="11.5" font-weight="600" fill="#15803D" text-anchor="middle">Resolved</text>
+  <rect x="466" y="872" width="74" height="26" rx="13" fill="#E2E8F0"/>
+  <text x="503" y="889" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Closed</text>
+  <rect x="556" y="872" width="150" height="26" rx="13" fill="#EEF2FF"/>
+  <text x="631" y="889" font-size="10.5" font-weight="600" fill="#635BEE" text-anchor="middle">Manual: override chip</text>
+
+  <!-- dark badges -->
+  <rect x="815" y="768" width="745" height="150" rx="12" fill="#0D1017" stroke="#292F3D"/>
+  <text x="839" y="796" font-size="11" font-weight="700" fill="#A1AAB9">DARK THEME</text>
+  <rect x="839" y="806" width="40" height="26" rx="13" fill="#F8717129"/>
+  <text x="859" y="823" font-size="12" font-weight="700" fill="#F87171" text-anchor="middle">P1</text>
+  <rect x="887" y="806" width="40" height="26" rx="13" fill="#FBBF2426"/>
+  <text x="907" y="823" font-size="12" font-weight="700" fill="#FBBF24" text-anchor="middle">P2</text>
+  <rect x="935" y="806" width="40" height="26" rx="13" fill="#60A5FA26"/>
+  <text x="955" y="823" font-size="12" font-weight="700" fill="#60A5FA" text-anchor="middle">P3</text>
+  <rect x="983" y="806" width="40" height="26" rx="13" fill="#94A3B826"/>
+  <text x="1003" y="823" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">P4</text>
+  <rect x="839" y="862" width="66" height="26" rx="13" fill="#60A5FA26"/>
+  <text x="872" y="879" font-size="11.5" font-weight="600" fill="#60A5FA" text-anchor="middle">New</text>
+  <rect x="913" y="862" width="104" height="26" rx="13" fill="#FBBF2426"/>
+  <text x="965" y="879" font-size="11.5" font-weight="600" fill="#FBBF24" text-anchor="middle">Investigating</text>
+  <rect x="1025" y="862" width="116" height="26" rx="13" fill="#A78BFA29"/>
+  <text x="1083" y="879" font-size="11.5" font-weight="600" fill="#A78BFA" text-anchor="middle">Solution Found</text>
+  <rect x="1149" y="862" width="84" height="26" rx="13" fill="#4ADE8026"/>
+  <text x="1191" y="879" font-size="11.5" font-weight="600" fill="#4ADE80" text-anchor="middle">Resolved</text>
+  <rect x="1241" y="862" width="74" height="26" rx="13" fill="#94A3B826"/>
+  <text x="1278" y="879" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">Closed</text>
+
+  <!-- ============ COMPONENTS ROW ============ -->
+  <text x="40" y="962" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="1">KEY COMPONENTS</text>
+
+  <!-- nav item -->
+  <rect x="40" y="976" width="360" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="56" y="990" width="96" height="36" rx="9" fill="#EEF2FF"/>
+  <text x="104" y="1013" font-size="12.5" font-weight="700" fill="#635BEE" text-anchor="middle">Queue</text>
+  <rect x="160" y="990" width="96" height="36" rx="9" fill="none"/>
+  <text x="208" y="1013" font-size="12.5" font-weight="500" fill="#475569" text-anchor="middle">Search</text>
+  <text x="56" y="1052" font-size="11" fill="#8A94A6">nav item: 36–40h · tinted pill = active view</text>
+
+  <!-- queue row snippet -->
+  <rect x="420" y="976" width="560" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="436" y="992" width="34" height="22" rx="11" fill="#FEE2E2"/>
+  <text x="453" y="1007" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="middle">P1</text>
+  <text x="482" y="1008" font-size="11" font-weight="600" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0042</text>
+  <text x="560" y="1008" font-size="12.5" font-weight="600" fill="#172033">Issue title</text>
+  <rect x="860" y="990" width="100" height="24" rx="12" fill="#FEF3C7"/>
+  <text x="910" y="1006" font-size="10.5" font-weight="600" fill="#B45309" text-anchor="middle">Investigating</text>
+  <text x="436" y="1042" font-size="11" fill="#8A94A6">Why P1: explanation always visible in the row</text>
+  <text x="436" y="1062" font-size="10.5" fill="#8A94A6">row 64h · hover #F8FAFC · selected = accent tint + 2px ring</text>
+
+  <!-- toast snippet -->
+  <rect x="1000" y="976" width="560" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="1016" y="992" width="320" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="1016" y="992" width="4" height="44" rx="2" fill="#15803D"/>
+  <circle cx="1044" cy="1014" r="9" fill="#DCFCE7"/>
+  <path d="M1040 1014l2.5 2.5 5-5.5" stroke="#15803D" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1062" y="1019" font-size="11.5" font-weight="600" fill="#172033">Changes saved.</text>
+  <text x="1016" y="1058" font-size="11" fill="#8A94A6">toast: bottom-right · icon + message + dismiss · ~4s auto-dismiss</text>
+  <text x="1340" y="1019" font-size="11" fill="#8A94A6">dialogues: centred on 40% scrim</text>
+
+  <!-- ============ STATES + MOTION ============ -->
+  <rect x="40" y="1092" width="745" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="64" y="1120" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="0.7">INTERACTION STATES SHOWN ACROSS MOCKS</text>
+  <text x="64" y="1144" font-size="12" fill="#64748B">default · hover · focused (2px ring) · selected · disabled · error · empty · open dropdown · popover · modal scrim · loading</text>
+  <text x="64" y="1166" font-size="12" fill="#64748B">loading = skeleton rows matching table layout · spinner on buttons in-flight</text>
+
+  <rect x="815" y="1092" width="745" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="839" y="1120" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="0.7">MOTION (reduced-motion honoured)</text>
+  <text x="839" y="1144" font-size="12" fill="#64748B">transitions 150–200ms · modal fade + subtle scale · toast fade + slide up · theme change = short colour swap</text>
+  <text x="839" y="1166" font-size="12" fill="#64748B">identical layout in both themes — tokens swap only, nothing moves</text>
+</svg>

@@ -384,10 +384,10 @@ installer spike installs · green CI · retro 1.
         acceptance criteria on its card.
 
 - **Day 3, Wed 16 Dec: UI/UX & wireframes** · ~3 h · M
-  - [ ] Application navigation and layout decided
-  - [ ] Drawn wireframes for all 4 views replace the ASCII sketches
+  - [x] Application navigation and layout decided
+  - [x] Drawn wireframes for all 4 views replace the ASCII sketches
         (low-fi → high-fi) → `wireframe-diagram.png`
-  - [ ] Visual design system drafted: colour tokens, type, spacing,
+  - [x] Visual design system drafted: colour tokens, type, spacing,
         component conventions (feeds `tokens.css` in Week 2)
   - **Done when:** wireframe file matches the agreed screens; design
         decisions recorded.

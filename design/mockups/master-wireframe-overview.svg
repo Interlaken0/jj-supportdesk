@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1250" viewBox="0 0 1600 1250" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- ===== MASTER WIREFRAME OVERVIEW · LIGHT ===== -->
+
+  <rect width="1600" height="1250" fill="#F6F7FB"/>
+
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#172033" letter-spacing="-0.4">JJ SupportDesk — wireframe overview (light theme)</text>
+  <text x="40" y="78" font-size="13" fill="#64748B">All agreed views plus notifications and the design system. Dark-theme twins share identical layouts — tokens swap only.</text>
+  <text x="1560" y="52" font-size="12" fill="#8A94A6" text-anchor="end">Sprint 1 · Day 3 · for wireframe-diagram.png</text>
+
+  <!-- ================= PANEL 1: WORK QUEUE ================= -->
+  <g id="panel-queue">
+    <rect x="40" y="100" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="40" y="100" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="40" y="118" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="56" y="108" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="76" y="119" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <rect x="200" y="104" width="52" height="22" rx="6" fill="#EEF2FF"/>
+    <text x="226" y="118" font-size="9.5" font-weight="700" fill="#635BEE" text-anchor="middle">Queue</text>
+    <text x="268" y="118" font-size="9.5" fill="#475569">Search</text>
+    <text x="314" y="118" font-size="9.5" fill="#475569">Reports</text>
+    <text x="760" y="118" font-size="9.5" fill="#475569" text-anchor="end">⚙ Settings</text>
+    <line x1="40" y1="130" x2="785" y2="130" stroke="#E2E8F0"/>
+
+    <text x="56" y="152" font-size="14" font-weight="700" fill="#172033">Work queue</text>
+    <rect x="640" y="138" width="130" height="22" rx="6" fill="#635BEE"/>
+    <text x="705" y="153" font-size="10" font-weight="600" fill="#F5F6FF" text-anchor="middle">New issue +</text>
+    <rect x="56" y="162" width="90" height="16" rx="8" fill="#EEF2FF"/>
+    <text x="101" y="173" font-size="8.5" font-weight="600" fill="#635BEE" text-anchor="middle">Acme Tools ✕</text>
+    <rect x="152" y="162" width="70" height="16" rx="4" fill="#F6F7FB" stroke="#E2E8F0"/>
+    <rect x="228" y="162" width="70" height="16" rx="4" fill="#F6F7FB" stroke="#E2E8F0"/>
+
+    <!-- table -->
+    <rect x="56" y="186" width="714" height="150" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="56" y="186" width="714" height="22" rx="8" fill="#F8FAFC"/>
+    <text x="68" y="201" font-size="8" font-weight="700" fill="#8A94A6">PRIORITY  ID    ISSUE              CUSTOMER    STATUS    AGE</text>
+    <rect x="68" y="216" width="24" height="14" rx="7" fill="#FEE2E2"/>
+    <text x="80" y="226" font-size="8.5" font-weight="700" fill="#B91C1C" text-anchor="middle">P1</text>
+    <text x="100" y="226" font-size="9" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0042</text>
+    <text x="170" y="226" font-size="9.5" font-weight="600" fill="#172033">Generated DLL not found on 64-bit hosts</text>
+    <rect x="430" y="216" width="66" height="14" rx="7" fill="#FEF3C7"/>
+    <text x="463" y="226" font-size="8" font-weight="600" fill="#B45309" text-anchor="middle">Investig.</text>
+    <text x="68" y="244" font-size="8.5" fill="#8A94A6">Why P1: category critical +40 · open 12 days +4 · Manual: escalation</text>
+    <line x1="56" y1="252" x2="770" y2="252" stroke="#EEF1F6"/>
+    <rect x="68" y="258" width="24" height="14" rx="7" fill="#FEF3C7"/>
+    <text x="80" y="268" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="middle">P2</text>
+    <text x="100" y="268" font-size="9" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0038</text>
+    <text x="170" y="268" font-size="9.5" font-weight="600" fill="#172033">Connector drops link after sleep mode</text>
+    <text x="68" y="286" font-size="8.5" fill="#8A94A6">Why P2: category major +30 · open 6 days +2</text>
+    <line x1="56" y1="294" x2="770" y2="294" stroke="#EEF1F6"/>
+    <rect x="68" y="300" width="24" height="14" rx="7" fill="#DBEAFE"/>
+    <text x="80" y="310" font-size="8.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">P3</text>
+    <text x="100" y="310" font-size="9" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0035</text>
+    <text x="170" y="310" font-size="9.5" font-weight="600" fill="#172033">Report totals differ between CSV exports</text>
+    <rect x="430" y="300" width="70" height="14" rx="7" fill="#EDE9FE"/>
+    <text x="465" y="310" font-size="8" font-weight="600" fill="#6D28D9" text-anchor="middle">Soln Found</text>
+    <text x="68" y="328" font-size="8.5" fill="#8A94A6">Why P3: category standard +20 · solution found +4</text>
+    <text x="56" y="348" font-size="9" font-weight="700" fill="#635BEE">1 · WORK QUEUE — filters · Why P# per row · footer keyboard hints</text>
+  </g>
+
+  <!-- ================= PANEL 2: ISSUE DETAIL ================= -->
+  <g id="panel-detail">
+    <rect x="815" y="100" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="815" y="100" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="815" y="118" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="831" y="108" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="851" y="119" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <line x1="815" y1="130" x2="1560" y2="130" stroke="#E2E8F0"/>
+
+    <text x="831" y="152" font-size="10" fill="#64748B">← Queue / <tspan font-family="'Cascadia Mono', Consolas, monospace" fill="#172033">ITM-0042</tspan></text>
+    <text x="831" y="172" font-size="13" font-weight="700" fill="#172033">Generated DLL not found on 64-bit hosts</text>
+    <rect x="831" y="180" width="24" height="16" rx="8" fill="#FEE2E2"/>
+    <text x="843" y="191" font-size="9" font-weight="700" fill="#B91C1C" text-anchor="middle">P1</text>
+    <rect x="1450" y="178" width="100" height="22" rx="6" fill="#635BEE"/>
+    <text x="1500" y="192" font-size="9.5" font-weight="600" fill="#F5F6FF" text-anchor="middle">Move status ▾</text>
+
+    <!-- left column -->
+    <rect x="831" y="204" width="470" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="843" y="220" font-size="8.5" font-weight="700" fill="#8A94A6">SYMPTOMS</text>
+    <text x="843" y="238" font-size="9.5" fill="#64748B">Customer reports the generated DLL fails on 64-bit hosts…</text>
+    <rect x="831" y="256" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="843" y="272" font-size="8.5" font-weight="700" fill="#8A94A6">SOLUTION — required before Solution Found</text>
+    <text x="843" y="290" font-size="9.5" fill="#64748B">Use the 64-bit library name…</text>
+    <rect x="831" y="308" width="470" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="845" cy="320" r="4" fill="#635BEE"/>
+    <line x1="845" y1="314" x2="845" y2="336" stroke="#E2E8F0" stroke-width="2"/>
+    <text x="857" y="324" font-size="9" font-weight="600" fill="#172033">HISTORY — append-only timeline</text>
+    <text x="857" y="338" font-size="8.5" fill="#8A94A6">New → Investigating · linked ITM-0004 · override P1</text>
+
+    <!-- right column -->
+    <rect x="1315" y="204" width="245" height="136" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1327" y="222" font-size="8.5" font-weight="700" fill="#8A94A6">PROPERTIES</text>
+    <text x="1327" y="240" font-size="9" fill="#64748B">Customer · Acme Tools</text>
+    <text x="1327" y="256" font-size="9" fill="#64748B">Product · Flow Bridge</text>
+    <text x="1327" y="272" font-size="9" fill="#64748B">Type · problem  Category · critical</text>
+    <text x="1327" y="288" font-size="9" fill="#64748B">Tags · dll, 64-bit</text>
+    <rect x="1327" y="298" width="220" height="34" rx="6" fill="#EEF2FF"/>
+    <text x="1337" y="312" font-size="8" font-weight="700" fill="#635BEE">WHY P1 — +40 critical · +4 age</text>
+    <text x="1337" y="326" font-size="8" fill="#635BEE">Manual: customer escalation</text>
+    <text x="831" y="348" font-size="9" font-weight="700" fill="#635BEE">2 · ISSUE DETAIL — 70/30 columns · sticky Save/Revert bar</text>
+  </g>
+
+  <!-- ================= PANEL 3: NEW ISSUE ================= -->
+  <g id="panel-new">
+    <rect x="40" y="385" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="40" y="385" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="40" y="403" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="56" y="393" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="76" y="404" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <line x1="40" y1="415" x2="785" y2="415" stroke="#E2E8F0"/>
+
+    <text x="56" y="437" font-size="10" fill="#64748B">← Queue / New issue</text>
+    <text x="56" y="457" font-size="13" font-weight="700" fill="#172033">New issue</text>
+    <rect x="56" y="466" width="470" height="34" rx="8" fill="#FEE2E2" opacity="0.4" stroke="#DC2626" stroke-opacity="0.5"/>
+    <circle cx="72" cy="483" r="7" fill="#DC2626"/>
+    <text x="72" y="487" font-size="9" font-weight="700" fill="#F5F6FF" text-anchor="middle">!</text>
+    <text x="86" y="487" font-size="9.5" font-weight="700" fill="#B91C1C">Please review the highlighted fields</text>
+
+    <rect x="56" y="508" width="470" height="30" rx="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.4"/>
+    <text x="68" y="528" font-size="9.5" fill="#8A94A6">Title *</text>
+    <rect x="56" y="546" width="470" height="60" rx="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.4"/>
+    <text x="68" y="564" font-size="9.5" fill="#8A94A6">Symptoms *</text>
+    <text x="56" y="624" font-size="9" font-weight="700" fill="#635BEE">3 · NEW ISSUE — same form layout · validation + error summary</text>
+
+    <!-- right column mini -->
+    <rect x="540" y="466" width="230" height="158" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="552" y="484" font-size="8.5" font-weight="700" fill="#8A94A6">DETAILS</text>
+    <rect x="552" y="492" width="206" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="560" y="507" font-size="9" fill="#172033">Customer * · Acme Tools</text>
+    <rect x="552" y="520" width="206" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="560" y="535" font-size="9" fill="#172033">Product * · Flow Bridge</text>
+    <rect x="552" y="548" width="98" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="558" y="563" font-size="9" fill="#172033">problem</text>
+    <rect x="658" y="548" width="100" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="664" y="563" font-size="9" fill="#8A94A6">Category</text>
+    <rect x="552" y="576" width="50" height="18" rx="9" fill="#EEF2FF"/>
+    <text x="577" y="589" font-size="8.5" font-weight="600" fill="#635BEE" text-anchor="middle">dll ✕</text>
+    <rect x="608" y="596" width="70" height="20" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="643" y="610" font-size="9" font-weight="600" fill="#64748B" text-anchor="middle">Cancel</text>
+    <rect x="684" y="596" width="74" height="20" rx="5" fill="#635BEE"/>
+    <text x="721" y="610" font-size="9" font-weight="600" fill="#F5F6FF" text-anchor="middle">Create</text>
+  </g>
+
+  <!-- ================= PANEL 4: SEARCH ================= -->
+  <g id="panel-search">
+    <rect x="815" y="385" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="815" y="385" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="815" y="403" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="831" y="393" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="851" y="404" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <rect x="975" y="389" width="52" height="22" rx="6" fill="#EEF2FF"/>
+    <text x="1001" y="403" font-size="9.5" font-weight="700" fill="#635BEE" text-anchor="middle">Search</text>
+    <line x1="815" y1="415" x2="1560" y2="415" stroke="#E2E8F0"/>
+
+    <text x="831" y="437" font-size="13" font-weight="700" fill="#172033">Search &amp; Solutions</text>
+    <rect x="831" y="448" width="560" height="30" rx="8" fill="#FFFFFF" stroke="#635BEE" stroke-width="1.6"/>
+    <text x="847" y="467" font-size="10.5" fill="#172033">⌕ dll 64-bit load error</text>
+    <rect x="1399" y="448" width="76" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="1437" y="467" font-size="9.5" fill="#172033" text-anchor="middle">Product ▾</text>
+    <rect x="1483" y="448" width="72" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="1519" y="467" font-size="9.5" fill="#172033" text-anchor="middle">Cat. ▾</text>
+
+    <!-- result cards -->
+    <rect x="831" y="488" width="724" height="66" rx="8" fill="#FFFFFF" stroke="#635BEE" stroke-width="1.5"/>
+    <text x="858" y="524" font-size="16" font-weight="700" fill="#635BEE" text-anchor="middle">92</text>
+    <text x="886" y="508" font-size="8.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0007 · Resolved</text>
+    <text x="886" y="524" font-size="10.5" font-weight="600" fill="#172033">Generated DLL not found when host is 64-bit</text>
+    <rect x="886" y="530" width="46" height="14" rx="4" fill="#F1F3F9"/>
+    <text x="909" y="540" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">tags +4</text>
+    <rect x="938" y="530" width="44" height="14" rx="4" fill="#F1F3F9"/>
+    <text x="960" y="540" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">title +3</text>
+    <rect x="988" y="530" width="56" height="14" rx="4" fill="#F1F3F9"/>
+    <text x="1016" y="540" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">solution +2</text>
+
+    <rect x="831" y="562" width="724" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="858" y="594" font-size="16" font-weight="700" fill="#475569" text-anchor="middle">61</text>
+    <text x="886" y="580" font-size="8.5" fill="#8A94A6" font-family="'Cascadia Mono', Consolas, monospace">ITM-0031 · Resolved</text>
+    <text x="886" y="596" font-size="10.5" font-weight="600" fill="#172033">Connector fails to load device library</text>
+    <rect x="886" y="602" width="44" height="14" rx="4" fill="#F1F3F9"/>
+    <text x="908" y="612" font-size="8" font-weight="600" fill="#475569" text-anchor="middle">title +2</text>
+    <text x="831" y="633" font-size="9" font-weight="700" fill="#635BEE">4 · SEARCH — explainable scores · no invented answers</text>
+  </g>
+
+  <!-- ================= PANEL 5: REPORTS ================= -->
+  <g id="panel-reports">
+    <rect x="40" y="670" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="40" y="670" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="40" y="688" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="56" y="678" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="76" y="689" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <rect x="320" y="674" width="52" height="22" rx="6" fill="#EEF2FF"/>
+    <text x="346" y="688" font-size="9.5" font-weight="700" fill="#635BEE" text-anchor="middle">Reports</text>
+    <line x1="40" y1="700" x2="785" y2="700" stroke="#E2E8F0"/>
+
+    <text x="56" y="722" font-size="13" font-weight="700" fill="#172033">Reports</text>
+    <rect x="560" y="708" width="100" height="22" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="610" y="722" font-size="9" fill="#172033" text-anchor="middle">Last 30 days ▾</text>
+    <rect x="668" y="708" width="102" height="22" rx="6" fill="#635BEE"/>
+    <text x="719" y="722" font-size="9" font-weight="600" fill="#F5F6FF" text-anchor="middle">Download CSV</text>
+
+    <rect x="56" y="738" width="340" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="68" y="756" font-size="8.5" font-weight="700" fill="#8A94A6">OPEN ISSUES</text>
+    <text x="68" y="780" font-size="18" font-weight="700" fill="#172033">14</text>
+    <rect x="408" y="738" width="362" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="420" y="756" font-size="8.5" font-weight="700" fill="#8A94A6">AVG TIME-TO-FIRST-RESOLUTION</text>
+    <text x="420" y="780" font-size="18" font-weight="700" fill="#172033">3.2 <tspan font-size="10" fill="#64748B">days</tspan></text>
+
+    <!-- mini bars -->
+    <rect x="56" y="798" width="340" height="110" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="68" y="816" font-size="9" font-weight="700" fill="#172033">Issues by customer</text>
+    <rect x="140" y="824" width="180" height="12" rx="4" fill="#635BEE"/>
+    <text x="68" y="834" font-size="8.5" fill="#64748B">Acme</text>
+    <text x="326" y="834" font-size="8.5" font-weight="700" fill="#172033">6</text>
+    <rect x="140" y="844" width="120" height="12" rx="4" fill="#635BEE" opacity="0.7"/>
+    <text x="68" y="854" font-size="8.5" fill="#64748B">Northfield</text>
+    <text x="266" y="854" font-size="8.5" font-weight="700" fill="#172033">4</text>
+    <rect x="140" y="864" width="120" height="12" rx="4" fill="#635BEE" opacity="0.55"/>
+    <text x="68" y="874" font-size="8.5" fill="#64748B">Delta</text>
+    <text x="266" y="874" font-size="8.5" font-weight="700" fill="#172033">4</text>
+    <text x="68" y="896" font-size="8" fill="#8A94A6">+ table equivalent for screen readers</text>
+
+    <rect x="408" y="798" width="362" height="110" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="420" y="816" font-size="9" font-weight="700" fill="#172033">Issues by product</text>
+    <rect x="504" y="824" width="196" height="12" rx="4" fill="#635BEE"/>
+    <text x="420" y="834" font-size="8.5" fill="#64748B">Flow Bridge</text>
+    <text x="706" y="834" font-size="8.5" font-weight="700" fill="#172033">7</text>
+    <rect x="504" y="844" width="140" height="12" rx="4" fill="#635BEE" opacity="0.7"/>
+    <text x="420" y="854" font-size="8.5" fill="#64748B">Report Builder</text>
+    <text x="650" y="854" font-size="8.5" font-weight="700" fill="#172033">5</text>
+    <rect x="504" y="864" width="56" height="12" rx="4" fill="#635BEE" opacity="0.55"/>
+    <text x="420" y="874" font-size="8.5" fill="#64748B">Legacy Link</text>
+    <text x="566" y="874" font-size="8.5" font-weight="700" fill="#172033">2</text>
+    <text x="420" y="896" font-size="8" fill="#8A94A6">definitions on screen · "Not available" when empty</text>
+    <text x="56" y="918" font-size="9" font-weight="700" fill="#635BEE">5 · REPORTS — agreed metrics only · CSV = what's shown</text>
+  </g>
+
+  <!-- ================= PANEL 6: SETTINGS ================= -->
+  <g id="panel-settings">
+    <rect x="815" y="670" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="815" y="670" width="745" height="30" rx="12" fill="#FDFDFF"/>
+    <rect x="815" y="688" width="745" height="12" fill="#FDFDFF"/>
+    <rect x="831" y="678" width="12" height="12" rx="3" fill="#635BEE"/>
+    <text x="851" y="689" font-size="10.5" font-weight="700" fill="#172033">JJ SupportDesk</text>
+    <rect x="1480" y="674" width="66" height="22" rx="6" fill="#EEF2FF"/>
+    <text x="1513" y="688" font-size="9.5" font-weight="700" fill="#635BEE" text-anchor="middle">Settings</text>
+    <line x1="815" y1="700" x2="1560" y2="700" stroke="#E2E8F0"/>
+
+    <text x="831" y="722" font-size="13" font-weight="700" fill="#172033">Settings</text>
+
+    <rect x="831" y="734" width="352" height="82" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="843" y="752" font-size="9.5" font-weight="700" fill="#172033">Customers · Products</text>
+    <text x="843" y="770" font-size="8.5" fill="#64748B">Acme Tools · Northfield · Delta Marine</text>
+    <text x="843" y="788" font-size="8.5" fill="#64748B">Flow Bridge · Report Builder · Legacy Link</text>
+
+    <rect x="1195" y="734" width="365" height="82" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1207" y="752" font-size="9.5" font-weight="700" fill="#172033">Appearance — System · Light · Dark</text>
+    <rect x="1207" y="760" width="80" height="44" rx="6" fill="#F6F7FB" stroke="#E2E8F0"/>
+    <rect x="1207" y="760" width="40" height="44" rx="6" fill="#FFFFFF"/>
+    <rect x="1247" y="760" width="40" height="44" rx="6" fill="#1E293B"/>
+    <rect x="1299" y="760" width="80" height="44" rx="6" fill="#F6F7FB" stroke="#635BEE" stroke-width="1.5"/>
+    <rect x="1391" y="760" width="80" height="44" rx="6" fill="#0D1017" stroke="#E2E8F0"/>
+    <text x="1247" y="816" font-size="8" fill="#64748B" text-anchor="middle">System</text>
+    <text x="1339" y="816" font-size="8" font-weight="700" fill="#635BEE" text-anchor="middle">Light</text>
+    <text x="1431" y="816" font-size="8" fill="#64748B" text-anchor="middle">Dark</text>
+
+    <rect x="831" y="824" width="352" height="80" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="843" y="842" font-size="9.5" font-weight="700" fill="#172033">Data operations</text>
+    <text x="843" y="860" font-size="8.5" fill="#64748B">Export · Create backup · Validated restore</text>
+    <text x="843" y="878" font-size="8.5" fill="#8A94A6">last backup yesterday 17:02 · local SQLite only</text>
+
+    <rect x="1195" y="824" width="365" height="80" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.4"/>
+    <text x="1207" y="842" font-size="9.5" font-weight="700" fill="#DC2626">Privacy actions — danger zone</text>
+    <rect x="1207" y="852" width="150" height="20" rx="5" fill="none" stroke="#DC2626"/>
+    <text x="1282" y="866" font-size="8.5" font-weight="600" fill="#DC2626" text-anchor="middle">Redact personal data</text>
+    <rect x="1365" y="852" width="150" height="20" rx="5" fill="none" stroke="#DC2626"/>
+    <text x="1440" y="866" font-size="8.5" font-weight="600" fill="#DC2626" text-anchor="middle">Delete history</text>
+    <text x="1207" y="892" font-size="8" fill="#8A94A6">typed confirmation required · separated from routine settings</text>
+    <text x="831" y="918" font-size="9" font-weight="700" fill="#635BEE">6 · SETTINGS — six agreed sections, nothing added</text>
+  </g>
+
+  <!-- ================= PANEL 7: NOTIFICATIONS ================= -->
+  <g id="panel-notifications">
+    <rect x="40" y="955" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="64" y="987" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="0.8">7 · NOTIFICATIONS &amp; DIALOGUES</text>
+
+    <!-- toasts -->
+    <rect x="64" y="1000" width="320" height="40" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="64" y="1000" width="4" height="40" rx="2" fill="#15803D"/>
+    <circle cx="90" cy="1020" r="9" fill="#DCFCE7"/>
+    <path d="M86 1020l2.5 2.5 5-5.5" stroke="#15803D" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="108" y="1025" font-size="10.5" font-weight="600" fill="#172033">Issue ITM-0043 created successfully.</text>
+
+    <rect x="64" y="1048" width="320" height="40" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.5"/>
+    <rect x="64" y="1048" width="4" height="40" rx="2" fill="#DC2626"/>
+    <circle cx="90" cy="1068" r="9" fill="#FEE2E2"/>
+    <line x1="86.5" y1="1064.5" x2="93.5" y2="1071.5" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="93.5" y1="1064.5" x2="86.5" y2="1071.5" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="108" y="1073" font-size="10.5" font-weight="600" fill="#172033">Unable to complete the database operation.</text>
+    <text x="64" y="1110" font-size="9.5" fill="#8A94A6">toasts: bottom-right · ~4s · errors persist until dismissed</text>
+
+    <!-- dialogues -->
+    <rect x="410" y="1000" width="360" height="90" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="428" y="1024" font-size="11" font-weight="700" fill="#172033">Unsaved changes</text>
+    <text x="428" y="1044" font-size="9.5" fill="#64748B">Keep editing · discard · or save first.</text>
+    <rect x="428" y="1056" width="80" height="22" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="468" y="1070" font-size="9" font-weight="600" fill="#64748B" text-anchor="middle">Keep</text>
+    <rect x="514" y="1056" width="90" height="22" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-opacity="0.4"/>
+    <text x="559" y="1070" font-size="9" font-weight="600" fill="#DC2626" text-anchor="middle">Discard</text>
+    <rect x="610" y="1056" width="90" height="22" rx="6" fill="#635BEE"/>
+    <text x="655" y="1070" font-size="9" font-weight="600" fill="#F5F6FF" text-anchor="middle">Save &amp; leave</text>
+
+    <rect x="410" y="1098" width="360" height="90" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.5"/>
+    <text x="428" y="1122" font-size="11" font-weight="700" fill="#172033">Delete all issue history?</text>
+    <text x="428" y="1142" font-size="9.5" fill="#64748B">Type DELETE to confirm — destructive actions are red.</text>
+    <rect x="640" y="1154" width="110" height="22" rx="6" fill="#DC2626"/>
+    <text x="695" y="1168" font-size="9" font-weight="700" fill="#F5F6FF" text-anchor="middle">Delete history</text>
+    <text x="64" y="1196" font-size="9" font-weight="700" fill="#635BEE">modals centred on dimmed scrim · popovers for small interactions</text>
+  </g>
+
+  <!-- ================= PANEL 8: DESIGN SYSTEM ================= -->
+  <g id="panel-system">
+    <rect x="815" y="955" width="745" height="255" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="839" y="987" font-size="11" font-weight="700" fill="#8A94A6" letter-spacing="0.8">8 · VISUAL DESIGN SYSTEM</text>
+
+    <!-- swatches -->
+    <rect x="839" y="1000" width="46" height="30" rx="6" fill="#F6F7FB" stroke="#E2E8F0"/>
+    <rect x="891" y="1000" width="46" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="943" y="1000" width="46" height="30" rx="6" fill="#635BEE"/>
+    <rect x="995" y="1000" width="46" height="30" rx="6" fill="#172033"/>
+    <rect x="1047" y="1000" width="46" height="30" rx="6" fill="#0D1017" stroke="#292F3D"/>
+    <rect x="1099" y="1000" width="46" height="30" rx="6" fill="#151922" stroke="#292F3D"/>
+    <rect x="1151" y="1000" width="46" height="30" rx="6" fill="#8B83FF"/>
+    <rect x="1203" y="1000" width="46" height="30" rx="6" fill="#F1F5F9"/>
+    <text x="839" y="1050" font-size="9.5" fill="#8A94A6">light tokens → dark tokens</text>
+
+    <!-- badges row -->
+    <rect x="839" y="1064" width="32" height="20" rx="10" fill="#FEE2E2"/>
+    <text x="855" y="1078" font-size="9.5" font-weight="700" fill="#B91C1C" text-anchor="middle">P1</text>
+    <rect x="877" y="1064" width="32" height="20" rx="10" fill="#FEF3C7"/>
+    <text x="893" y="1078" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">P2</text>
+    <rect x="915" y="1064" width="32" height="20" rx="10" fill="#DBEAFE"/>
+    <text x="931" y="1078" font-size="9.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">P3</text>
+    <rect x="953" y="1064" width="32" height="20" rx="10" fill="#E2E8F0"/>
+    <text x="969" y="1078" font-size="9.5" font-weight="700" fill="#475569" text-anchor="middle">P4</text>
+    <rect x="995" y="1064" width="56" height="20" rx="10" fill="#DBEAFE"/>
+    <text x="1023" y="1078" font-size="9" font-weight="600" fill="#1D4ED8" text-anchor="middle">New</text>
+    <rect x="1057" y="1064" width="88" height="20" rx="10" fill="#FEF3C7"/>
+    <text x="1101" y="1078" font-size="9" font-weight="600" fill="#B45309" text-anchor="middle">Investigating</text>
+    <rect x="1151" y="1064" width="94" height="20" rx="10" fill="#EDE9FE"/>
+    <text x="1198" y="1078" font-size="9" font-weight="600" fill="#6D28D9" text-anchor="middle">Solution Found</text>
+    <rect x="1251" y="1064" width="70" height="20" rx="10" fill="#DCFCE7"/>
+    <text x="1286" y="1078" font-size="9" font-weight="600" fill="#15803D" text-anchor="middle">Resolved</text>
+    <rect x="1327" y="1064" width="60" height="20" rx="10" fill="#E2E8F0"/>
+    <text x="1357" y="1078" font-size="9" font-weight="600" fill="#475569" text-anchor="middle">Closed</text>
+
+    <!-- buttons + type -->
+    <rect x="839" y="1096" width="80" height="30" rx="7" fill="#635BEE"/>
+    <text x="879" y="1115" font-size="10" font-weight="600" fill="#F5F6FF" text-anchor="middle">Primary</text>
+    <rect x="927" y="1096" width="90" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="972" y="1115" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Secondary</text>
+    <rect x="1025" y="1096" width="90" height="30" rx="7" fill="#DC2626"/>
+    <text x="1070" y="1115" font-size="10" font-weight="600" fill="#F5F6FF" text-anchor="middle">Destructive</text>
+    <rect x="1123" y="1096" width="120" height="30" rx="7" fill="#FFFFFF" stroke="#635BEE" stroke-width="2"/>
+    <text x="1183" y="1115" font-size="10" font-weight="600" fill="#635BEE" text-anchor="middle">2px focus ring</text>
+    <text x="839" y="1156" font-size="10.5" fill="#64748B">Inter 400/500/600–700 · 8px spacing base · radius 8/12 · transitions 150–200ms · reduced-motion respected</text>
+    <text x="839" y="1180" font-size="9.5" fill="#8A94A6">feeds tokens.css in Week 2 — this file documents the decisions, not the implementation</text>
+    <text x="839" y="1196" font-size="9" font-weight="700" fill="#635BEE">identical layout both themes · tokens swap only</text>
+  </g>
+</svg>

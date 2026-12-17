@@ -9,7 +9,15 @@ Timestamps ISO-8601 UTC. Optional missing values are `NULL`.
 > written in Sprint 1. Mapping decisions from Jeff's `data-model.md`
 > are in `design-notes.md`.
 
-## ERD (working sketch; replace with generated diagram for evidence)
+## ERD
+
+![Entity-relationship diagram](../diagrams/db-erd.svg)
+
+PNG export: `../portfolio-evidence/screenshots/db-erd.png`
+(generated from this source, 17 Dec 2026).
+
+<details>
+<summary>Mermaid source</summary>
 
 ```mermaid
 erDiagram
@@ -19,7 +27,59 @@ erDiagram
     ITEMS ||--o{ STATUS_HISTORY : records
     ITEMS ||--o{ ITEM_LINKS : links
     ITEM_LINKS }o--|| ITEMS : targets
+
+    CUSTOMERS {
+        text id PK "CUS-nnnn"
+        text name
+        text cohort
+        int active
+    }
+    CONTACTS {
+        int id PK
+        text customer_id FK
+        text name
+        text email
+    }
+    PRODUCTS {
+        text id PK "PRD-nnnn"
+        text name
+        text components "JSON array"
+        int active
+    }
+    ITEMS {
+        text id PK "ITM-nnnn"
+        text type "problem wish question feedback"
+        text title
+        text customer_id FK
+        text product_id FK
+        text status
+        text category
+        text solution_summary
+        int priority_override
+        int archived
+    }
+    STATUS_HISTORY {
+        int id PK
+        text item_id FK
+        text from_status
+        text to_status
+        text by
+        text note
+        text at
+    }
+    ITEM_LINKS {
+        int id PK
+        text item_id FK
+        text kind "related-to duplicate-of"
+        text target_id FK
+    }
 ```
+
+</details>
+
+`settings` and `schema_migrations` are internal stores (key/value
+vocabularies, migration ledger), not domain entities, so they stay off
+the ERD.
 
 ## Tables
 
@@ -53,7 +113,7 @@ erDiagram
 | Column | Type | Notes |
 |--------|------|-------|
 | id | TEXT PK | `ITM-nnnn` |
-| type | TEXT NOT NULL | `problem`,`wish`,`structural`,`feedback`,`question` |
+| type | TEXT NOT NULL | `problem`,`wish`,`question`,`feedback` |
 | title | TEXT NOT NULL | |
 | customer_id | TEXT NOT NULL → customers(id) | |
 | contact_name | TEXT NULL | which of the customer's people raised it |

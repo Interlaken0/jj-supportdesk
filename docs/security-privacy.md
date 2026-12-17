@@ -5,6 +5,9 @@ malicious import files) and **operational** risk (lost device, bad
 restore, personal-data requests). Electron configuration follows the
 official security guidance [R1].
 
+> Threat table reviewed 17 Dec 2026 (Sprint 1, Day 4): every risk maps
+> to a control and a verification; consistent with `architecture.md`.
+
 ## 1. Threats → controls → tests
 
 | Risk | Control | Verification |

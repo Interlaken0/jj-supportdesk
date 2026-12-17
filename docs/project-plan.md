@@ -260,32 +260,48 @@ A plain JSON file is a file format, not a non-relational database: it has no ind
 
 ### Architecture
 
+![Process boundary](diagrams/architecture-boundary.svg)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart TD
-    UI["React renderer"] -->|"Narrow operations"| PRE["Preload bridge"]
-    PRE -->|"Validated IPC"| MAIN["Main-process handlers"]
-    MAIN --> LOGIC["Search, priority and lifecycle"]
-    MAIN --> STORE["Storage and recovery"]
-    STORE --> DB[("Local SQLite")]
-    STORE --> FILE["User-selected export or backup"]
+    UI[React renderer] -->|Narrow operations| PRE[Preload bridge]
+    PRE -->|Validated IPC| MAIN[Main-process handlers]
+    MAIN --> LOGIC[Search, priority and lifecycle]
+    MAIN --> STORE[Storage and recovery]
+    STORE --> DB[(Local SQLite)]
+    STORE --> FILE[User-selected export or backup]
 ```
+
+</details>
 
 Inter-process communication (IPC) is the controlled boundary between the interface and privileged operations. The renderer receives only the methods it needs; it cannot send arbitrary channels, SQL or file paths. The release loads packaged local assets, with no production HTTP server.
 
 ### Data flow
 
+![Data flow](diagrams/workflow-dataflow.svg)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
-flowchart LR
-    J["Jeff (user)"] -->|"Issue, customer and product details"| P1["Capture and validate"]
-    J -->|"Filters, queries and decisions"| P2["Queue, search and reports"]
-    J -->|"Backup and privacy requests"| P3["Backup, restore and privacy"]
-    A["Customer report (via Jeff)"] -.->|"Symptoms and outcome"| P1
-    P1 -->|"Validated records"| D1[("SQLite: items, history, links")]
-    D1 --> P2
-    P2 -->|"Priorities, results and figures"| J
-    P3 <-->|"Export, restore and redaction"| D1
-    P3 <-->|"JSON, CSV and backup files"| D2[("User-selected files and backups")]
+flowchart TD
+    A[Customer report via Jeff] -->|Symptoms and outcome| P1[Capture and validate]
+    J[Jeff] -->|Issue, customer and product details| P1
+    P1 -->|Validated records| D1[(SQLite store)]
+    D1 --> P2[Queue, search and reports]
+    J -->|Filters, queries and decisions| P2
+    P2 -->|Priorities, results and figures| J
+    J -->|Backup and privacy requests| P3[Backup, restore and privacy]
+    P3 -->|Export, restore and redaction| D1
+    D1 -->|Store contents| P3
+    P3 -->|JSON, CSV and backup files| D2[(Files and backups)]
+    D2 -->|Restored files| P3
 ```
+
+</details>
 
 All data stays on the local machine. External input arrives only through Jeff; no customer system connects directly. Every flow to a data store crosses the validated IPC boundary described above.
 
@@ -297,26 +313,33 @@ All data stays on the local machine. External input arrives only through Jeff; n
 **Outputs:** prioritised task, history, solution and searchable closed record.  
 **Exceptions:** invalid input, failed fix, duplicate, reopening, save failure and privacy redaction.
 
+![Workflow](diagrams/workflow-lifecycle.svg)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart TD
-    A["Customer report"] --> B["Capture and validate"]
-    B --> C{"Valid?"}
-    C -->|"No"| D["Explain errors and retain input"]
+    A[Customer report] --> B[Capture and validate]
+    B --> C{Valid}
+    C -->|No| D[Explain errors and retain input]
     D --> B
-    C -->|"Yes"| E["Save as New"]
-    E --> F{"Answer already known?"}
-    F -->|"No"| G["Investigate"]
-    F -->|"Yes"| H["Record solution"]
+    C -->|Yes| E[Save as New]
+    E --> F{Answer already known}
+    F -->|No| G[Investigate]
+    F -->|Yes| H[Record solution]
     G --> H
-    H --> I{"Works when checked?"}
-    I -->|"No"| G
-    I -->|"Yes"| J["Mark Resolved"]
-    J --> K{"Closure evidence complete?"}
-    K -->|"No"| L["Await confirmation"]
+    H --> I{Works when checked}
+    I -->|No| G
+    I -->|Yes| J[Mark Resolved]
+    J --> K{Closure evidence complete}
+    K -->|No| L[Await confirmation]
     L --> K
-    K -->|"Yes"| M["Close and retain in search"]
-    M -->|"Problem returns"| G
+    K -->|Yes| M[Close and retain in search]
+    M -->|Problem returns| G
 ```
+
+</details>
 
 Exceptional closure follows the reason rules in section 6 and is documented alongside the main flow.
 

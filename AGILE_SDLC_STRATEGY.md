@@ -393,11 +393,11 @@ installer spike installs · green CI · retro 1.
         decisions recorded.
 
 - **Day 4, Thu 17 Dec: architecture & technical specifications** · ~3 h · M
-  - [ ] Process-boundary architecture + technical specifications
+  - [x] Process-boundary architecture + technical specifications
         (`docs/architecture.md` confirmed)
-  - [ ] Database design: schema draft + ERD + JSON→SQLite mapping
+  - [x] Database design: schema draft + ERD + JSON→SQLite mapping
         (`docs/database/`) → `db-erd.png`
-  - [ ] Threat review → `security-privacy.md` §1 table completed
+  - [x] Threat review → `security-privacy.md` §1 table completed
   - **Done when:** architecture/database docs committed; threat table
         complete.
 

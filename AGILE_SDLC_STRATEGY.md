@@ -402,10 +402,10 @@ installer spike installs · green CI · retro 1.
         complete.
 
 - **Day 5, Fri 18 Dec: decisions, risk & backlog** · ~3 h · M
-  - [ ] ADRs 001–007 drafted (status proposed → record Jeff's existing
+  - [x] ADRs 001–007 drafted (status proposed → record Jeff's existing
         acceptance, D14)
-  - [ ] Risk register reviewed (incl. the compressed Week 2 risk)
-  - [ ] Trello backlog finalised; development workflow preparation
+  - [x] Risk register reviewed (incl. the compressed Week 2 risk)
+  - [x] Trello backlog finalised; development workflow preparation
         complete; weekly email update to Jeff
   - **Done when:** artefacts committed; backlog ready for Week 2.
 

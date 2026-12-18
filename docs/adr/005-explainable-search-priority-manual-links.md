@@ -2,7 +2,8 @@
 
 ## Status
 
-Proposed (D14). Constants confirmed by Jeff: D3 (priority), D4 (search
+Proposed (D14). Flip to Accepted after the Sprint-1 review records it.
+Constants confirmed by Jeff: D3 (priority), D4 (search
 weights; synonym list only if justified for acceptance examples).
 
 ## Context

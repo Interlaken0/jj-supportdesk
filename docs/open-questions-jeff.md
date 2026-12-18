@@ -23,6 +23,11 @@ New questions are added here as they arise during the sprints._
   functionality). Approval confirmed by Greg on Jeff's behalf; the
   agreed direction is documented in `requirements/wireframe.md` and
   rendered in `design/mockups/`.
+- **18 Dec 2026 (Day 5, Sprint 1):** week-1 update email asked two
+  re-confirmation questions; **Jeff's reply:** Q1, Jackie usability
+  session: "Yes, I'll arrange it with Jackie for that week (w/c 25
+  Jan)." Q2, UAT: "Yes, Tue 2 Feb on my PC, ~2 hours is still good."
+  Reaffirms Q3 and Q4 from 11 Dec 2026.
 
 ## Answered
 

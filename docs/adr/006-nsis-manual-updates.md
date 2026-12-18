@@ -2,7 +2,8 @@
 
 ## Status
 
-Proposed (D14). Signing deferred: unsigned builds accepted (D11);
+Proposed (D14). Flip to Accepted after the Sprint-1 review records it.
+Signing deferred: unsigned builds accepted (D11);
 distribution is the approved installer copied to Jeff's USB drive.
 
 ## Context

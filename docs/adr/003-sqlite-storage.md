@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed (D14).
+Proposed (D14). Flip to Accepted after the Sprint-1 review records it.
 
 ## Context
 

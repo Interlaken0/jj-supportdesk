@@ -223,6 +223,12 @@ initiation requirement that the logic core is UI-free and testable.
 | R9 | Evidence gaps appear late | Low | High | Update evidence docs at every review |
 | R10 | Real customer data slips into dev | Low | High | Synthetic fixtures only until D9 compliance confirmed |
 
+> Register reviewed 18 Dec 2026 (Sprint 1, Day 5): all eleven risks
+> remain live. R1 (capacity) and R11 (compressed Week 2) are the
+> closest watch items going into the four-day second week; R2 starts
+> burning down on Day 9 with the installer spike. No likelihood or
+> impact scores changed.
+
 ---
 
 ## 9. Security & data protection (summary; detail in `docs/security-privacy.md`)

@@ -2,8 +2,9 @@
 
 ## Status
 
-Proposed (accepted in principle, D14). Record **exact verified
-versions** here once the Sprint-1 compatibility check completes.
+Proposed (accepted in principle, D14). Flip to Accepted after the
+Sprint-1 review records it. Record **exact verified versions** here
+once the Sprint-1 compatibility check completes.
 
 ## Context
 

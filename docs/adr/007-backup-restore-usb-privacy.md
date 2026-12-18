@@ -2,7 +2,8 @@
 
 ## Status
 
-Proposed (D14). Jeff provides an external USB drive (D10). Arrangement
+Proposed (D14). Flip to Accepted after the Sprint-1 review records it.
+Jeff provides an external USB drive (D10). Arrangement
 agreed 11 Dec 2026: stick kept away from the PC, backup copied across
 weekly, last 4 backups kept.
 

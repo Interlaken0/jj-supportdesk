@@ -1,4 +1,7 @@
-# Functional & Non-Functional Requirements — JJ SupportDesk
+# Functional & Non-Functional Requirements: JJ SupportDesk
+
+> Final check completed 15 Dec 2026, consistent with `project-plan.md`
+> §2 and PID exclusions; no changes required.
 
 ## Functional scope (F01–F13)
 
@@ -19,16 +22,16 @@
 | F13 | Windows release | Offline NSIS installer, working installed app, release notes, recovery guide, Jeff's acceptance record |
 
 The searchable knowledge base **is** the set of resolved/closed issues
-with solutions — there is no separate article editor.
+with solutions. There is no separate article editor.
 
 ## Non-functional requirements (NFR01–NFR08)
 
 | ID | Requirement | Target & verification |
 |----|-------------|------------------------|
 | NFR01 | Offline operation | All core functions work without network; installed app runs without dev tools (UAT01) |
-| NFR02 | Performance | Proposed: filtered search/queue < 1 s on the agreed 5,000-record fixture; cold start < 5 s on Jeff's machine — confirm after Sprint-1 measurement |
-| NFR03 | Accessibility/usability | Relevant WCAG 2.2 AA aimed for; keyboard workflow, 200% zoom, both themes — record actual checks |
-| NFR04 | Security | Context isolation, sandbox, narrow IPC, input validation — threat→test mapping in `docs/security-privacy.md` |
+| NFR02 | Performance | Proposed: filtered search/queue < 1 s on the agreed 5,000-record fixture; cold start < 5 s on Jeff's machine; confirm after Sprint-1 measurement |
+| NFR03 | Accessibility/usability | Relevant WCAG 2.2 AA aimed for; keyboard workflow, 200% zoom, both themes; record actual checks |
+| NFR04 | Security | Context isolation, sandbox, narrow IPC, input validation; threat→test mapping in `docs/security-privacy.md` |
 | NFR05 | Data integrity | Transactions, constraints, validated restores; no silent data loss; interrupted ops leave a usable DB |
 | NFR06 | Privacy | Minimal contact data; documented export/redaction; no telemetry or cloud transfer of customer content |
 | NFR07 | Maintainability | Small modules, automated tests, ADRs, reproducible `npm ci` builds |

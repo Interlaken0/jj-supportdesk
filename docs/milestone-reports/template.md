@@ -1,12 +1,12 @@
-# Sprint N milestone report — JJ SupportDesk
+# Sprint N milestone report: JJ SupportDesk
 
-**Sprint:** N — <name> (Weeks X–Y, <dates>)
+**Sprint:** N (<name>) · Weeks X–Y, <dates>
 **Sprint goal:** <restated from AGILE_SDLC_STRATEGY.md>
 **Report date:** <date sent> · **From:** Greg · **To:** Jeff
 
 ## Done this sprint
 
-- <plain-English bullet per delivered item — what it does, not the code>
+- <plain-English bullet per delivered item: what it does, not the code>
 -
 
 ## Goal vs plan
@@ -23,7 +23,7 @@
 
 ## Review outcome
 
-<Jeff's decision — accepted / returned cards, verbatim where possible>
+<Jeff's decision: accepted / returned cards, verbatim where possible>
 
 ## Decisions needed from you
 

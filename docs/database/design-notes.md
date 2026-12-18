@@ -1,7 +1,7 @@
-# Database Design Notes — JSON → SQLite mapping
+# Database Design Notes: JSON → SQLite mapping
 
 Jeff's `data-model.md` is the shared spine. This file
-records how it maps to SQLite and every **deliberate reduction** — the
+records how it maps to SQLite and every **deliberate reduction**: the
 evidence that reductions were chosen, not dropped silently.
 
 ## Mapping decisions
@@ -26,24 +26,24 @@ evidence that reductions were chosen, not dropped silently.
 Issues↔customers↔products↔history↔links are connected records where
 consistency matters (status + history commit together). SQLite gives
 FKs, CHECK constraints, UNIQUE indexes and ACID transactions in one
-embedded file — no server, offline-friendly, trivially back-up-able via
+embedded file: no server, offline-friendly, trivially back-up-able via
 the SQLite backup API. A JSON file is an interchange format here
 (export/backup), not the database. Full discussion: `project-plan.md`
-§6 — that comparison is recorded there.
+§6; that comparison is recorded there.
 
 ## Import policy
 
 - General restore only accepts the app's **versioned export schema**.
 - A separate documented dev importer adapts Jeff's fictional
-  `sample-data.json` — it must not silently drop unsupported fields;
+  `sample-data.json`; it must not silently drop unsupported fields;
   unknown fields are reported.
 - Compare logical content on restore, not byte-for-byte JSON formatting.
 
 ## Index plan (start)
 
-- `items(status, archived)` — queue query
-- `items(customer_id)`, `items(product_id)` — filters/reports
-- `status_history(item_id, at)` — history + resolution time
+- `items(status, archived)`: queue query
+- `items(customer_id)`, `items(product_id)`: filters/reports
+- `status_history(item_id, at)`: history + resolution time
 - `item_links(item_id)`, `item_links(target_id)`
 - Revisit with the 5,000-record performance fixture (NFR02).
 
@@ -51,4 +51,4 @@ the SQLite backup API. A JSON file is an interchange format here
 
 Keep the "fields before screens" principle: where a later phase needs a
 field (`fix_kind`, `found_in_version`), prefer including the nullable
-column now over a migration later — record choices above as they're made.
+column now over a migration later; record choices above as they're made.

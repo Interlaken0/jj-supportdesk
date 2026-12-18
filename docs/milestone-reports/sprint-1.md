@@ -1,8 +1,8 @@
-# Sprint 1 milestone report — JJ SupportDesk
+# Sprint 1 milestone report: JJ SupportDesk
 
-**Sprint:** 1 — Foundations, requirements & design (Weeks 1–2: 14–18 Dec + 28–31 Dec 2026; Christmas break 21–27 Dec)
+**Sprint:** 1 (Foundations, requirements & design) · Weeks 1–2: 14–18 Dec + 28–31 Dec 2026; Christmas break 21–27 Dec
 **Sprint goal:** Confirm baseline; requirements, wireframes, architecture and decisions documented; app shell + SQLite + CI foundations; early packaged installer.
-**Report date:** Thu 31 Dec 2026 — sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
+**Report date:** Thu 31 Dec 2026, sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
 
 ## Done this sprint
 
@@ -25,7 +25,7 @@
 
 ## Review outcome
 
-_Jeff's decision — verbatim where possible._
+_Jeff's decision (verbatim where possible)._
 
 ## Decisions needed from you
 

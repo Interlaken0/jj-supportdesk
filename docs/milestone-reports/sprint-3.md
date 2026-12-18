@@ -1,8 +1,8 @@
-# Sprint 3 milestone report — JJ SupportDesk
+# Sprint 3 milestone report: JJ SupportDesk
 
-**Sprint:** 3 — Search, reporting, security & integration (Weeks 5–6: 18–29 Jan 2027)
+**Sprint:** 3 (Search, reporting, security & integration) · Weeks 5–6: 18–29 Jan 2027
 **Sprint goal:** Search, reports + CSV, export/restore, backups, privacy ops. Feature freeze at sprint end.
-**Report date:** Fri 29 Jan 2027 — sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
+**Report date:** Fri 29 Jan 2027, sent same day as sprint review, by email · **From:** Greg · **To:** Jeff
 
 ## Done this sprint
 
@@ -25,7 +25,7 @@
 
 ## Review outcome
 
-_Jeff's decision — verbatim where possible._
+_Jeff's decision (verbatim where possible)._
 
 ## Decisions needed from you
 

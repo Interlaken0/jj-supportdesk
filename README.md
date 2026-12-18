@@ -6,7 +6,7 @@ confirmed fixes into a searchable knowledge base.
 
 - **Developer:** Greg Schaerer (Level 4 Software Developer)
 - **Stakeholder / product owner / user:** Jeff Evemy
-- **Method:** Agile SDLC, Scrumban — 3 two-working-week sprints + a 1-working-week completion sprint, Trello
+- **Method:** Agile SDLC, Scrumban (3 two-working-week sprints + a 1-working-week completion sprint), Trello
 - **Schedule:** Mon 14 Dec 2026 – Fri 5 Feb 2027; Mon–Fri only · Christmas break 21–27 Dec 2026 · no work Fri 1 Jan 2027 · 7 × 16 h = 112 h
 - **Baseline plan:** `docs/project-plan.md`
 - **Working plan (daily tasks → release):** `AGILE_SDLC_STRATEGY.md`
@@ -30,7 +30,7 @@ npm run build:win   # build + NSIS installer into release/
 ```
 
 > Fill in the exact script names once `package.json` exists; keep this
-> table accurate — it is part of the handover documentation.
+> table accurate, as it is part of the handover documentation.
 
 ## Documentation map
 

@@ -1,15 +1,23 @@
-# Database Schema — JJ SupportDesk
+# Database Schema: JJ SupportDesk
 
 SQLite via better-sqlite3 · WAL mode · foreign keys ON · migrations in
 `src/main/db/migrations/` applied in order, recorded in
 `SchemaMigrations`. IDs are text (`CUS-0001`, `ITM-0042`), never reused.
 Timestamps ISO-8601 UTC. Optional missing values are `NULL`.
 
-> Status: **draft** — confirm final DDL against migrations as they're
+> Status: **draft**; confirm final DDL against migrations as they're
 > written in Sprint 1. Mapping decisions from Jeff's `data-model.md`
 > are in `design-notes.md`.
 
-## ERD (working sketch — replace with generated diagram for evidence)
+## ERD
+
+![Entity-relationship diagram](../diagrams/db-erd.svg)
+
+PNG export: `../portfolio-evidence/screenshots/db-erd.png`
+(generated from this source, 17 Dec 2026).
+
+<details>
+<summary>Mermaid source</summary>
 
 ```mermaid
 erDiagram
@@ -19,7 +27,59 @@ erDiagram
     ITEMS ||--o{ STATUS_HISTORY : records
     ITEMS ||--o{ ITEM_LINKS : links
     ITEM_LINKS }o--|| ITEMS : targets
+
+    CUSTOMERS {
+        text id PK "CUS-nnnn"
+        text name
+        text cohort
+        int active
+    }
+    CONTACTS {
+        int id PK
+        text customer_id FK
+        text name
+        text email
+    }
+    PRODUCTS {
+        text id PK "PRD-nnnn"
+        text name
+        text components "JSON array"
+        int active
+    }
+    ITEMS {
+        text id PK "ITM-nnnn"
+        text type "problem wish question feedback"
+        text title
+        text customer_id FK
+        text product_id FK
+        text status
+        text category
+        text solution_summary
+        int priority_override
+        int archived
+    }
+    STATUS_HISTORY {
+        int id PK
+        text item_id FK
+        text from_status
+        text to_status
+        text by
+        text note
+        text at
+    }
+    ITEM_LINKS {
+        int id PK
+        text item_id FK
+        text kind "related-to duplicate-of"
+        text target_id FK
+    }
 ```
+
+</details>
+
+`settings` and `schema_migrations` are internal stores (key/value
+vocabularies, migration ledger), not domain entities, so they stay off
+the ERD.
 
 ## Tables
 
@@ -33,7 +93,7 @@ erDiagram
 | active | INTEGER NOT NULL DEFAULT 1 | 0 = archived, never deleted |
 | created_at | TEXT NOT NULL | ISO-8601 UTC |
 
-### contacts  *(minimal personal data — see security-privacy)*
+### contacts  *(minimal personal data, see security-privacy)*
 | Column | Type | Notes |
 |--------|------|-------|
 | id | INTEGER PK | |
@@ -49,11 +109,11 @@ erDiagram
 | components | TEXT (JSON array) | optional finer split, e.g. Designer/Connector/Help |
 | active | INTEGER NOT NULL DEFAULT 1 | |
 
-### items  *(central record — problem/wish/question/feedback are all items)*
+### items  *(central record: problem/wish/question/feedback are all items)*
 | Column | Type | Notes |
 |--------|------|-------|
 | id | TEXT PK | `ITM-nnnn` |
-| type | TEXT NOT NULL | `problem`,`wish`,`structural`,`feedback`,`question` |
+| type | TEXT NOT NULL | `problem`,`wish`,`question`,`feedback` |
 | title | TEXT NOT NULL | |
 | customer_id | TEXT NOT NULL → customers(id) | |
 | contact_name | TEXT NULL | which of the customer's people raised it |
@@ -61,7 +121,7 @@ erDiagram
 | component | TEXT NULL | must be one of product.components if set |
 | symptoms | TEXT NOT NULL | what the customer observed |
 | details | TEXT NULL | steps/environment |
-| tags | TEXT (JSON array) | lower-case keywords — documented compromise (ADR/design-notes) |
+| tags | TEXT (JSON array) | lower-case keywords, documented compromise (ADR/design-notes) |
 | category | TEXT NULL | `critical`,`irritating`,`improvement`,`nice-if`,`off-topic`,`other` |
 | status | TEXT NOT NULL DEFAULT 'new' | `new`,`investigating`,`solution-found`,`resolved`,`closed` |
 | solution_summary | TEXT NULL | required for Solution Found (guard) |
@@ -75,7 +135,7 @@ erDiagram
 | created_at / updated_at | TEXT NOT NULL | |
 
 Computed-not-stored: priority score/band/factors, queue membership,
-statistics, similarity — derived per
+statistics, similarity, derived per
 `docs/algorithms-and-data-structures.md`. (Priority factors may be cached
 for display but are always re-derivable.)
 
@@ -98,11 +158,11 @@ for display but are always re-derivable.)
 | kind | TEXT NOT NULL | `related-to` / `duplicate-of` |
 | target_id | TEXT NOT NULL → items(id) | |
 | created_at | TEXT NOT NULL | |
-| — | UNIQUE(item_id, kind, target_id) | + CHECK(item_id != target_id) |
+| table-level | UNIQUE(item_id, kind, target_id) | + CHECK(item_id != target_id) |
 
 ### settings
 Key/value for vocabularies (type, category, fixKind, closeReason,
-cohort, source), theme preference, counters — **vocabularies live in
+cohort, source), theme preference, counters. **Vocabularies live in
 data, not code** (initiation principle 8).
 
 ### schema_migrations
@@ -114,4 +174,4 @@ data, not code** (initiation principle 8).
 - Archived customers/products can't be selected for **new** items but
   remain valid for existing references.
 - Restore validates version/schema/references → atomic commit.
-- Parameterised statements only — no string-built SQL anywhere.
+- Parameterised statements only. No string-built SQL anywhere.

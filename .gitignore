@@ -30,3 +30,7 @@ coverage/
 Thumbs.db
 .vscode/
 .idea/
+
+# agent notes — local only, never committed
+AGENTS.md
+.devin/rules/docs-rules.md

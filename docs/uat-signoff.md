@@ -1,15 +1,15 @@
-# Acceptance & Sign-off Record — JJ SupportDesk
+# Acceptance & Sign-off Record: JJ SupportDesk
 
-**Status:** ☐ Blank — prepared in advance, completed at UAT (Week 7, w/c 1 Feb 2027).
+**Status:** ☐ Blank, prepared in advance, completed at UAT (Week 7, w/c 1 Feb 2027).
 
 This is the formal record of Jeff's acceptance of the **final tested
 build** of JJ SupportDesk (decision D15: Jeff agreed to record his
-acceptance of the final tested build at UAT). It is completed once —
-against a specific, identified build — after UAT01–UAT15 have been
+acceptance of the final tested build at UAT). It is completed once,
+against a specific, identified build, after UAT01–UAT15 have been
 executed on the **installed** application per `docs/uat/uat-scripts.md`.
 
 > Scope approval, ADR acceptance and sprint reviews are **not** product
-> acceptance. Approval applies to the identified build only — not to a
+> acceptance. Approval applies to the identified build only, not to a
 > later untested rebuild. Leave every field blank until testing occurs;
 > record actual results, not expected ones.
 
@@ -25,10 +25,10 @@ executed on the **installed** application per `docs/uat/uat-scripts.md`.
 | Installer SHA-256 checksum | _fill in_ |
 | Build source (CI run / release ref) | _link_ |
 | Release notes reference | _link to GitHub Release / CHANGELOG entry_ |
-| Signing status | Unsigned (D11 — SmartScreen behaviour recorded: _fill in_) |
+| Signing status | Unsigned (D11: SmartScreen behaviour recorded: _fill in_) |
 | Test date(s) | _fill in_ |
 | Test machine / Windows environment | Jeff's agreed x64 machine (D2): _fill in details_ |
-| Application data state | _fresh install / upgrade from vX — which?_ |
+| Application data state | _fresh install / upgrade from vX; which?_ |
 | Test data | Synthetic records only (no real customer data, D9) |
 
 ## 2. Acceptance criteria (agreed rule)
@@ -74,17 +74,17 @@ Detail in `docs/uat/uat-scripts.md`; evidence in `docs/uat/evidence/`.
 
 > Select one and delete the others.
 
-- ☐ **Accepted** — the build meets the acceptance criteria.
-- ☐ **Accepted with minor limitations** — as listed in §4, with follow-up
+- ☐ **Accepted**: the build meets the acceptance criteria.
+- ☐ **Accepted with minor limitations**: as listed in §4, with follow-up
   cards agreed.
-- ☐ **Rejected** — reasons and returned cards recorded: _fill in_.
+- ☐ **Rejected**: reasons and returned cards recorded: _fill in_.
 
 ## 6. Confirmation
 
 | Role | Name | Confirmation / signature | Date |
 |------|------|--------------------------|------|
-| Stakeholder — acceptance | Jeff Evemy | _signature or written confirmation_ | |
-| Developer — handover | Greg Schaerer | _signature or written confirmation_ | |
+| Stakeholder (acceptance) | Jeff Evemy | _signature or written confirmation_ | |
+| Developer (handover) | Greg Schaerer | _signature or written confirmation_ | |
 
 A photo/scan of the signed record may also be saved to
 `docs/uat/evidence/uat-signoff.png`.
@@ -97,7 +97,7 @@ A photo/scan of the signed record may also be saved to
 - [ ] Install/update verified on Jeff's PC; version confirmed in-app
 - [ ] Handover walkthrough completed and noted in
       `docs/deployment-handover.md`
-- [ ] Maintenance ownership confirmed — Jeff (D13)
+- [ ] Maintenance ownership confirmed: Jeff (D13)
 - [ ] Final retrospective + project reflection completed
       (`docs/retrospectives/sprint-4.md`)
 - [ ] Follow-up cards from §4 created and scheduled

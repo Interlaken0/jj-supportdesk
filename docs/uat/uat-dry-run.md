@@ -1,9 +1,9 @@
-# UAT Dry Run — JJ SupportDesk
+# UAT Dry Run: JJ SupportDesk
 
 Greg's own rehearsal of `uat-scripts.md` on the installed release
 candidate, done in **Sprint 3** so Jeff's Week-7 session is smooth.
 For each test: build version, result, anything that confused *you*
-(if it confused you it will confuse Jeff — fix the script or the UI).
+(if it confused you it will confuse Jeff; fix the script or the UI).
 
 | ID | Result | Notes / friction found | Action taken |
 |----|--------|------------------------|--------------|

@@ -416,13 +416,13 @@ installer spike installs · green CI · retro 1.
 #### Days: Week 2 (Mon 28 – Thu 31 Dec 2026, shortened week, full 16 h)
 
 - **Day 6, Mon 28 Dec: scaffold & secure shell** · ~4 h · M
-  - [ ] Git/GitHub configuration; electron-vite + React (JS/JSX)
+  - [x] Git/GitHub configuration; electron-vite + React (JS/JSX)
         scaffold; `src/main`, `src/preload`, `src/renderer` structure
-  - [ ] Main-process window + preload bridge + renderer boot; narrow IPC
+  - [x] Main-process window + preload bridge + renderer boot; narrow IPC
         round-trips
-  - [ ] Electron security flags: `contextIsolation` + `sandbox` on,
+  - [x] Electron security flags: `contextIsolation` + `sandbox` on,
         `nodeIntegration` off, restrictive CSP (NFR04)
-  - [ ] Exact dependency versions recorded → ADR-002 + lockfile;
+  - [x] Exact dependency versions recorded → ADR-002 + lockfile;
         Conventional Commits + commitlint + Husky hooks +
         `commit-and-tag-version` / `.versionrc`
   - **Done when:** dev app launches from `npm run dev`; security config

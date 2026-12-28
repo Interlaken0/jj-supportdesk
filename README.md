@@ -21,16 +21,20 @@ Commits + commitlint + commit-and-tag-version.
 ## Commands
 
 ```bash
-npm ci          # install (locked)
-npm run dev     # run in development
-npm test        # unit / component / integration tests
-npm run lint    # ESLint
-npm run build   # production build
-npm run build:win   # build + NSIS installer into release/
+npm ci            # install (locked)
+npm run dev       # run in development
+npm run build     # production build
+npm start         # preview the production build
+npm test          # unit / component / integration tests (Vitest, from Sprint 1 Day 7)
+npm run lint      # ESLint (from Day 9)
+npm run build:win # build + NSIS installer into release/ (from Day 9)
+npm run release   # commit-and-tag-version: version bump + changelog + tag
 ```
 
-> Fill in the exact script names once `package.json` exists; keep this
-> table accurate, as it is part of the handover documentation.
+> Script names above match `package.json`; entries marked "from Day N"
+> are wired in `package.json` now but only work once that day's
+> dependency is installed. Keep this table accurate, as it is part of
+> the handover documentation.
 
 ## Documentation map
 

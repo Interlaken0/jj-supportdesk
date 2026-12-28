@@ -41,7 +41,15 @@ trade-off.
   mitigated by Zod boundary validation + tests; native module rebuild
   needed for Electron vs host Node (rebuild steps kept separate; the
   Sprint-1 installer spike de-risks this early, R2).
-- Exact versions: _fill in after Sprint-1 verification; mirror lockfile._
+- Exact versions (installed 28 Dec 2026, mirror lockfile): electron
+  45.8.2 · electron-vite 6.0.0 · vite 8.4.5 · @vitejs/plugin-react
+  6.3.1 · @electron-toolkit/utils 4.0.0 · react/react-dom 19.3.1 ·
+  @commitlint/cli + config-conventional 21.3.0 · husky 9.1.7 ·
+  commit-and-tag-version 13.6.2 · tooling on Node LTS v24.22.1.
+  Versions published <7 days before install were pinned down to the
+  newest release that passed the minimum-age rule (vite 8.4.6 → 8.4.5,
+  @vitejs/plugin-react 6.4.0 → 6.3.1, commit-and-tag-version 13.6.3 →
+  13.6.2).
 
 ## Security & testing implications
 

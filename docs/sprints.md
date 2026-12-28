@@ -28,6 +28,21 @@ Mon 21 – Sun 27 Dec 2026 (0 h) · no development Fri 1 Jan 2027 ·
 | 3 | 18–29 Jan 2027 | Search, reports, recovery, privacy, UAT prep; feature freeze | 32 / _ | _ | sprint-3.md |
 | 4 (completion wk) | 1–5 Feb 2027 | Regression gates, UAT, release, handover | 16 / _ | _ | sprint-4.md |
 
+## Hours log (actuals vs planned, per standing rule 5)
+
+| Day | Date | Planned | Actual |
+|-----|------|---------|--------|
+| Day 1 | Mon 14 Dec 2026 | ~3 h | 3 h |
+| Day 2 | Tue 15 Dec 2026 | ~3 h | 3 h |
+| Day 3 | Wed 16 Dec 2026 | ~3 h | 3 h |
+| Day 4 | Thu 17 Dec 2026 | ~3 h | 3.5 h (incl. diagram debugging carried over) |
+| Day 5 | Fri 18 Dec 2026 | ~3 h | 3.5 h (incl. Trello backlog finalisation + weekly email) |
+| **Week 1 total** | | ~15 h | **16 h** |
+| Day 6 | Mon 28 Dec 2026 | ~4 h | 6 h (incl. environment debugging: Electron binary postinstall skip, ELECTRON_RUN_AS_NODE machine variable) |
+
+Week 2 (28–31 Dec) rows added as the days complete; the sprint total
+lands in the table above at the 31 Dec review.
+
 ## Change requests log
 
 Record every scope change: date · request · reason · effort · displaced

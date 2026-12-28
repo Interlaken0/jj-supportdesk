@@ -6,11 +6,6 @@
 **Exceptions:** invalid input, failed fix, duplicate, reopening, save
 failure, privacy redaction.
 
-![Workflow: customer report to closed record](diagrams/workflow-lifecycle.svg)
-
-<details>
-<summary>Mermaid source</summary>
-
 ```mermaid
 flowchart TD
     A[Customer report] --> B[Capture and validate]
@@ -31,8 +26,6 @@ flowchart TD
     K -->|Yes| M[Close and retain in search]
     M -->|Problem returns| G
 ```
-
-</details>
 
 ## Lifecycle state rules
 
@@ -55,11 +48,6 @@ closures record their reason alongside the transition.
 
 ## Data flow
 
-![Data flow: Jeff, the app and local stores](diagrams/workflow-dataflow.svg)
-
-<details>
-<summary>Mermaid source</summary>
-
 ```mermaid
 flowchart TD
     A[Customer report via Jeff] -->|Symptoms and outcome| P1[Capture and validate]
@@ -74,8 +62,6 @@ flowchart TD
     P3 -->|JSON, CSV and backup files| D2[(Files and backups)]
     D2 -->|Restored files| P3
 ```
-
-</details>
 
 All data stays on the local machine. External input arrives only through
 Jeff; no customer system connects directly. Every flow to a store

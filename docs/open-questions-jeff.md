@@ -6,8 +6,9 @@ async-decision trail.
 
 ## Outstanding
 
-_None: all current questions answered by Jeff's email, 11 Dec 2026.
-New questions are added here as they arise during the sprints._
+_No open questions at present. Dated entries below are the running
+log of questions and Jeff's replies during the project; kick-off
+answers (Q1–Q8a) sit in the Answered table._
 
 - **14 Dec 2026 (Day 1, Sprint 1):** checked at end of day; no new
   questions arose. Jeff's kick-off review of the baseline docs
@@ -28,6 +29,17 @@ New questions are added here as they arise during the sprints._
   session: "Yes, I'll arrange it with Jackie for that week (w/c 25
   Jan)." Q2, UAT: "Yes, Tue 2 Feb on my PC, ~2 hours is still good."
   Reaffirms Q3 and Q4 from 11 Dec 2026.
+- **22 Dec 2026 (Christmas break):** repo link shared with Jeff by
+  email (https://github.com/Interlaken0/jj-supportdesk). Repo is
+  public; Jeff has read access to docs, mockups, diagrams and
+  history. Feedback channel stays email; his replies are logged here.
+- **28 Dec 2026 (Day 6, Sprint 1):** Q6 vocab lists were due before
+  21 Dec and have not arrived. Proceeding on the placeholder
+  vocabulary already established in the mockups (products: Flow
+  Bridge, Report Builder, Legacy Link, Other; customers: Acme Tools,
+  Northfield Pumps, Delta Marine, Westbrook Foods). Jeff to be chased
+  in the 31 Dec weekly email; if his real lists arrive they replace
+  the seed fixture, a one-file change.
 
 ## Answered
 

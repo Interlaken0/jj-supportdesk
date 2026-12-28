@@ -11,13 +11,8 @@ Timestamps ISO-8601 UTC. Optional missing values are `NULL`.
 
 ## ERD
 
-![Entity-relationship diagram](../diagrams/db-erd.svg)
-
 PNG export: `../portfolio-evidence/screenshots/db-erd.png`
 (generated from this source, 17 Dec 2026).
-
-<details>
-<summary>Mermaid source</summary>
 
 ```mermaid
 erDiagram
@@ -74,8 +69,6 @@ erDiagram
         text target_id FK
     }
 ```
-
-</details>
 
 `settings` and `schema_migrations` are internal stores (key/value
 vocabularies, migration ledger), not domain entities, so they stay off

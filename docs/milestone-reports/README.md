@@ -44,11 +44,12 @@ Rules:
 
 ```text
 JJ SupportDesk — week 1 update
-Done: app shell + SQLite initialised, issue saves and survives restart,
-CI green on first push.
-Next: lifecycle states + queue sorting.
-Q1: Queue ordering — priority band then oldest-first: OK to demo that?
-Q2: Customer list — import your sample JSON or type real ones in?
+Done: wireframes + design system finished, architecture and database
+design confirmed, ADRs recorded, backlog ready for Week 2.
+Next: app scaffold, SQLite data layer and the first installer test
+after the break (Mon 28 Dec – Thu 31 Dec).
+Q1: OK to confirm Jackie for one 30–45 min usability session w/c 25 Jan?
+Q2: For UAT on Tue 2 Feb — your usual PC, ~2 h, still good?
 ```
 
 ### Questions to draw from

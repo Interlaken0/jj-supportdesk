@@ -175,11 +175,6 @@ better-sqlite3 rebuild/packaging immediately.
 
 ## 7. Architecture overview
 
-![Process boundary](docs/diagrams/architecture-boundary.svg)
-
-<details>
-<summary>Mermaid source</summary>
-
 ```mermaid
 flowchart TD
     UI[React renderer] -->|Narrow operations| PRE[Preload bridge]
@@ -189,8 +184,6 @@ flowchart TD
     STORE --> DB[(Local SQLite)]
     STORE --> FILE[User-selected export or backup]
 ```
-
-</details>
 
 The renderer only sees the methods it needs: no arbitrary channels, SQL
 or file paths. Release loads packaged local assets; no production HTTP

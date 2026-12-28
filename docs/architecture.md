@@ -2,11 +2,6 @@
 
 ## Process boundary
 
-![Process boundary](diagrams/architecture-boundary.svg)
-
-<details>
-<summary>Mermaid source</summary>
-
 ```mermaid
 flowchart TD
     UI[React renderer] -->|Narrow operations| PRE[Preload bridge]
@@ -16,8 +11,6 @@ flowchart TD
     STORE --> DB[(Local SQLite)]
     STORE --> FILE[User-selected export or backup]
 ```
-
-</details>
 
 - **Renderer (untrusted):** React views only. No Node APIs, no SQL, no
   file paths, no network.

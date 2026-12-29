@@ -429,11 +429,12 @@ installer spike installs · green CI · retro 1.
         reviewed against `security-privacy.md` §1.
 
 - **Day 7, Tue 29 Dec: data layer** · ~4 h · M
-  - [ ] better-sqlite3 initialised; schema v1 (customers, contacts,
+  - [x] better-sqlite3 initialised; schema v1 (customers, contacts,
         products, issues, history) per `docs/database/schema.md` +
         `SchemaMigrations` table
-  - [ ] Migration runner (versioned `PRAGMA user_version` steps)
-  - [ ] Zod schemas for every input boundary; first validation unit
+  - [x] Migration runner (versioned steps recorded in
+        `SchemaMigrations`, one transaction per migration)
+  - [x] Zod schemas for every input boundary; first validation unit
         tests (Vitest configuration)
   - **Done when:** schema creates empty DB; bad input rejected at
         boundary.

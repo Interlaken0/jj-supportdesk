@@ -37,8 +37,9 @@ real temporary database.
 
 - Positive: ACID guarantees for multi-step writes; easy file backup
   (SQLite backup API, not blind file copy); portable.
-- Negative: native module → rebuild for Electron packaging (handled per
-  ADR-002 / CI guide); single-writer (fine for one user).
+- Negative: native module, but better-sqlite3 13.x is N-API
+  (ABI-stable), so the shipped prebuild loads under Electron with no
+  rebuild step; single-writer (fine for one user).
 - JSON-to-SQLite mapping from Jeff's `data-model.md` is documented in
   `docs/database/design-notes.md`, including deliberate reductions;
   imports reject unknown shapes loudly rather than silently dropping

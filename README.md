@@ -25,7 +25,7 @@ npm ci            # install (locked)
 npm run dev       # run in development
 npm run build     # production build
 npm start         # preview the production build
-npm test          # unit / component / integration tests (Vitest, from Sprint 1 Day 7)
+npm test          # unit tests (Vitest, 26 tests covering schema, migrations, boundary validation)
 npm run lint      # ESLint (from Day 9)
 npm run build:win # build + NSIS installer into release/ (from Day 9)
 npm run release   # commit-and-tag-version: version bump + changelog + tag

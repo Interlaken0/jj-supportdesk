@@ -34,3 +34,4 @@ Thumbs.db
 # agent notes — local only, never committed
 AGENTS.md
 .devin/rules/docs-rules.md
+.devin/ksb-reference.md

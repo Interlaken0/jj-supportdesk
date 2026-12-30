@@ -96,6 +96,13 @@ const StatusTransition = z
     }
   });
 
+// Settings writes are allowlisted per key: the bridge never accepts
+// arbitrary key/value pairs (ADR-004). Extend the union as settings land.
+const SettingWrite = z.object({
+  key: z.literal('ui.theme'),
+  value: z.enum(['light', 'dark', 'system']),
+});
+
 const ItemLink = z.object({
   item_id: z.string().regex(ID_PATTERNS.item),
   kind: z.enum(LINK_KINDS),
@@ -120,6 +127,7 @@ module.exports = {
   isoDate,
   NewCustomer,
   NewProduct,
+  SettingWrite,
   NewItem,
   ItemUpdate,
   StatusTransition,

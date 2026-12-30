@@ -40,6 +40,7 @@ Mon 21 – Sun 27 Dec 2026 (0 h) · no development Fri 1 Jan 2027 ·
 | **Week 1 total** | | ~15 h | **16 h** |
 | Day 6 | Mon 28 Dec 2026 | ~4 h | 6 h (incl. environment debugging: Electron binary postinstall skip, ELECTRON_RUN_AS_NODE machine variable) |
 | Day 7 | Tue 29 Dec 2026 | ~4 h | 4 h |
+| Day 8 | Wed 30 Dec 2026 | ~4 h | 4 h |
 
 Week 2 (28–31 Dec) rows added as the days complete; the sprint total
 lands in the table above at the 31 Dec review.

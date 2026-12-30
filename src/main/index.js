@@ -1,6 +1,13 @@
 import { app, shell, BrowserWindow, ipcMain } from 'electron'
 import { join } from 'node:path'
 import { is } from '@electron-toolkit/utils'
+import dbModule from './db/connection.js'
+import schemasModule from '../shared/schemas.js'
+
+const { openDatabase } = dbModule
+const { SettingWrite } = schemasModule
+
+let db = null
 
 function createWindow() {
   const mainWindow = new BrowserWindow({
@@ -36,9 +43,30 @@ function createWindow() {
 }
 
 // Narrow IPC surface: one channel per operation, defined here only.
+// Payloads are validated with Zod before touching the database.
 ipcMain.handle('app:getVersion', () => app.getVersion())
 
+ipcMain.handle('settings:get', (_e, key) => {
+  if (typeof key !== 'string' || key.length > 100) return null
+  const row = db.prepare('SELECT value FROM settings WHERE key = ?').get(key)
+  return row ? JSON.parse(row.value) : null
+})
+
+ipcMain.handle('settings:set', (_e, payload) => {
+  const parsed = SettingWrite.safeParse(payload)
+  if (!parsed.success) return { ok: false, errors: parsed.error.issues }
+  const { key, value } = parsed.data
+  db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(
+    key,
+    JSON.stringify(value)
+  )
+  return { ok: true }
+})
+
 app.whenReady().then(() => {
+  db = openDatabase(join(app.getPath('userData'), 'jj-supportdesk.db'), {
+    seedDev: is.dev
+  })
   createWindow()
 
   app.on('activate', () => {
@@ -47,5 +75,6 @@ app.whenReady().then(() => {
 })
 
 app.on('window-all-closed', () => {
+  if (db) db.close()
   if (process.platform !== 'darwin') app.quit()
 })

@@ -51,7 +51,7 @@ trade-off.
   6.3.1 · @electron-toolkit/utils 4.0.0 · react/react-dom 19.3.1 ·
   @commitlint/cli + config-conventional 21.3.0 · husky 9.1.7 ·
   commit-and-tag-version 13.6.2 · better-sqlite3 13.2.0 · zod 4.6.7 ·
-  vitest 5.1.2 · tooling on Node LTS v24.22.1. better-sqlite3 is
+  vitest 5.1.2 · lucide-react 1.96.0 · tooling on Node LTS v24.22.1. better-sqlite3 is
   N-API (ABI-stable), so its prebuild loads under Electron with no
   rebuild; @electron/rebuild was evaluated on 29 Dec and removed as
   unnecessary.

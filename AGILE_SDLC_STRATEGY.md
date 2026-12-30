@@ -440,10 +440,10 @@ installer spike installs · green CI · retro 1.
         boundary.
 
 - **Day 8, Wed 30 Dec: UI foundations (US10 start)** · ~4 h · M
-  - [ ] `tokens.css` written (colour/spacing/type/radius, light + dark)
-  - [ ] App shell: header nav (Queue · Search · Reports · ⚙), first
+  - [x] `tokens.css` written (colour/spacing/type/radius, light + dark)
+  - [x] App shell: header nav (Queue · Search · Reports · ⚙), first
         reusable `.module.css` components, chosen Lucide icons + labels
-  - [ ] Theme detection (`prefers-color-scheme`) + persisted override
+  - [x] Theme detection (`prefers-color-scheme`) + persisted override
   - **Done when:** both themes render; preference survives restart.
 
 - **Day 9, Thu 31 Dec: installer, CI & close** · ~4 h · M

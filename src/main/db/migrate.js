@@ -3,17 +3,10 @@
 // each in its own transaction, recorded in schema_migrations.
 // Idempotent: a second run applies nothing.
 
-const fs = require('node:fs');
-const path = require('node:path');
-
-const MIGRATIONS_DIR = path.join(__dirname, 'migrations');
+const migrations = require('./migrations/index.js');
 
 function loadMigrations() {
-  return fs
-    .readdirSync(MIGRATIONS_DIR)
-    .filter((f) => f.endsWith('.js'))
-    .map((f) => require(path.join(MIGRATIONS_DIR, f)))
-    .sort((a, b) => a.version - b.version);
+  return [...migrations].sort((a, b) => a.version - b.version);
 }
 
 function migrate(db) {

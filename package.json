@@ -1,6 +1,6 @@
 {
   "name": "jj-supportdesk",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Offline issue and solution tracker for a single support engineer",
   "private": true,
   "main": "out/main/index.js",

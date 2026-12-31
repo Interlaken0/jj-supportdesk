@@ -131,7 +131,7 @@ screenshots.**
 | Commits | Conventional Commits + commitlint | Feeds the automated changelog |
 | Changelog | commit-and-tag-version + `.versionrc` | Generates CHANGELOG.md, bumps version, tags |
 | Packaging | electron-builder → NSIS | `JJ-SupportDesk-Setup-x.y.z.exe`, per-user offline; uninstall + update-preserves-data |
-| CI/CD | GitHub Actions: `ci.yml` / `release.yml` | Windows runners; locked `npm ci`, lint, tests + coverage, build; least-privilege permissions; manual release workflow |
+| CI/CD | GitHub Actions: `ci.yml` / `release.yml` | Windows runners; locked `npm ci --ignore-scripts`, commitlint, Vitest, build; least-privilege permissions; manual release workflow |
 | Dependencies | Dependabot weekly | Reviewed updates only; no unattended major-version merges |
 | Planning | Trello | Board per the section above |
 | Dev runtime | Node.js LTS (compatible Node 24 line) | Dev tooling only; Electron ships its own bundled runtime |
@@ -447,18 +447,21 @@ installer spike installs · green CI · retro 1.
   - **Done when:** both themes render; preference survives restart.
 
 - **Day 9, Thu 31 Dec: installer, CI & close** · ~4 h · M
-  - [ ] electron-builder NSIS per-user offline target (US12): the
-        project's biggest technical risk, deliberately early
-  - [ ] better-sqlite3 rebuilt for the **packaged** Electron runtime
-        (separate from host-Node test build, verify both); install +
-        launch the packaged app offline; uninstall works
-  - [ ] `ci.yml` + `release.yml` skeletons: `npm ci` → native-module
-        rebuild for host-Node tests → commitlint → ESLint → Vitest
-        (+coverage) → build; first green run, screenshot
-        `process-ci-first-green.png` / `process-actions-green.png`
-  - [ ] NFR02 baseline measurement recorded (cold start); docs sweep:
-        `sprints.md`, `open-questions-jeff.md`, evidence screenshots
-        linked
+  - [x] electron-builder NSIS per-user offline target (US12): the
+        project's biggest technical risk, deliberately early.
+        electron-builder 26.18.1, `build:win` →
+        `dist/JJ SupportDesk Setup 0.0.0.exe`
+  - [x] better-sqlite3 for the **packaged** Electron runtime: no
+        rebuild needed, the shipped N-API prebuild loads in
+        production; installer installed, launched and uninstalled
+        cleanly (evidence `ui-install-uninstall.png`)
+  - [x] `ci.yml` + `release.yml`: `npm ci --ignore-scripts` →
+        commitlint → Vitest → build on a Windows runner; green on run
+        #3 after two config fixes logged in the learning log;
+        `process-ci-first-green.png` filed. ESLint/coverage steps
+        omitted, neither exists in the project yet
+  - [x] NFR02 baseline recorded: packaged app cold start → DB open
+        = 0.94 s on the dev machine (31 Dec); docs sweep done
   - [ ] Sprint review demo → Jeff's decision · retro 1 · milestone
         report emailed (`milestone-reports/sprint-1.md`) · weekly
         email update (last working day of Week 2)

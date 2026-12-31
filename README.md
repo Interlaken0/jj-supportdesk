@@ -14,9 +14,10 @@ confirmed fixes into a searchable knowledge base.
 ## Tech stack
 
 Electron · React (JavaScript/JSX) · electron-vite · SQLite
-(better-sqlite3) · Zod · Vitest + React Testing Library · ESLint +
-Prettier · electron-builder (NSIS) · GitHub Actions · Conventional
-Commits + commitlint + commit-and-tag-version.
+(better-sqlite3) · Zod · Vitest · lucide-react · electron-builder
+(NSIS) · GitHub Actions · Conventional Commits + commitlint +
+commit-and-tag-version. ESLint and Prettier are in the approved
+stack (ADR-002) but not yet installed.
 
 ## Commands
 
@@ -26,8 +27,8 @@ npm run dev       # run in development
 npm run build     # production build
 npm start         # preview the production build
 npm test          # unit tests (Vitest; schema, migrations, boundary validation, theme)
-npm run lint      # ESLint (from Day 9)
-npm run build:win # build + NSIS installer into release/ (from Day 9)
+npm run lint      # ESLint (script exists; ESLint itself not installed yet)
+npm run build:win # build + NSIS installer into dist/
 npm run release   # commit-and-tag-version: version bump + changelog + tag
 ```
 

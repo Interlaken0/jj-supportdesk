@@ -28,11 +28,23 @@ jobs:
         run: npm ci --ignore-scripts
 
       - name: Version bump, changelog and tag
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          npm run release
-          echo "TAG=$(git describe --tags --abbrev=0)" >> $env:GITHUB_ENV
+          $version = node -p "require('./package.json').version"
+          $bump = $true
+          if (git tag -l "v$version") {
+            gh release view "v$version" *>$null
+            if ($LASTEXITCODE -ne 0) {
+              $bump = $false
+              Write-Output "v$version tagged but has no GitHub Release; reusing tag"
+            }
+          }
+          if ($bump) { npm run release }
+          $tag = git describe --tags --abbrev=0
+          echo "TAG=$tag" >> $env:GITHUB_ENV
         shell: pwsh
 
       - name: Push version commit and tag

@@ -36,7 +36,7 @@ jobs:
 
       - name: Commitlint (last commit on push)
         if: github.event_name == 'push'
-        run: npx commitlint --last 1
+        run: npx commitlint --last
 
       - name: Unit tests
         run: npm test

@@ -23,7 +23,7 @@ Mon 21 – Sun 27 Dec 2026 (0 h) · no development Fri 1 Jan 2027 ·
 
 | Sprint | Dates | Goal | Planned h / Actual h | Review outcome (Jeff's decision) | Retro |
 |--------|-------|------|----------------------|----------------------------------|-------|
-| 1 | 14–18 Dec + 28–31 Dec 2026 | Foundations, requirements & design; app+SQLite+CI+installer foundations | 32 / _ | _ | sprint-1.md |
+| 1 | 14–18 Dec + 28–31 Dec 2026 | Foundations, requirements & design; app+SQLite+CI+installer foundations | 32 / 35 | _ | sprint-1.md |
 | 2 | 4–15 Jan 2027 | Records + capture; lifecycle + transactional history + queue; solutions + links | 32 / _ | _ | sprint-2.md |
 | 3 | 18–29 Jan 2027 | Search, reports, recovery, privacy, UAT prep; feature freeze | 32 / _ | _ | sprint-3.md |
 | 4 (completion wk) | 1–5 Feb 2027 | Regression gates, UAT, release, handover | 16 / _ | _ | sprint-4.md |
@@ -41,6 +41,8 @@ Mon 21 – Sun 27 Dec 2026 (0 h) · no development Fri 1 Jan 2027 ·
 | Day 6 | Mon 28 Dec 2026 | ~4 h | 6 h (incl. environment debugging: Electron binary postinstall skip, ELECTRON_RUN_AS_NODE machine variable) |
 | Day 7 | Tue 29 Dec 2026 | ~4 h | 4 h |
 | Day 8 | Wed 30 Dec 2026 | ~4 h | 4 h |
+| Day 9 | Thu 31 Dec 2026 | ~4 h | 5 h (incl. three CI runs to green plus the release dispatch fix and re-dispatch) |
+| **Week 2 total** | | ~16 h | **19 h** |
 
 Week 2 (28–31 Dec) rows added as the days complete; the sprint total
 lands in the table above at the 31 Dec review.

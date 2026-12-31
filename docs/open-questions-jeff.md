@@ -40,6 +40,10 @@ answers (Q1–Q8a) sit in the Answered table._
   Northfield Pumps, Delta Marine, Westbrook Foods). Jeff to be chased
   in the 31 Dec weekly email; if his real lists arrive they replace
   the seed fixture, a one-file change.
+- **31 Dec 2026 (Day 9, Sprint 1 close):** Q6 resolved by verbal
+  agreement. Jeff confirmed the placeholder vocabulary carries the
+  work; the seed fixture ships as-is and the real lists are no longer
+  needed. Sprint-1 report and weekly email updated to drop the chase.
 
 ## Answered
 

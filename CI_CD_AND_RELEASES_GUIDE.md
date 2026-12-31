@@ -98,6 +98,11 @@ which fails on runners without Visual Studio (found Day 9).
 
 1. Identify candidate commit/version; automated gates green.
 2. Dispatch `release.yml` → build + smoke-test on Windows runner.
+   The workflow is idempotent: if the version tag already exists but
+   has no GitHub Release (a failed run's leftover state), it reuses
+   the tag instead of bumping again. `build:win` passes
+   `--publish never` so electron-builder cannot self-publish; the
+   release is owned by action-gh-release.
 3. Signing: not required (D11). Record the SmartScreen behaviour honestly.
 4. SHA-256 checksum generated; release notes drafted; artefact retained.
 5. UAT runs **on that exact build**; Jeff signs the record (D12/D15).

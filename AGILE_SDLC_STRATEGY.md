@@ -462,9 +462,10 @@ installer spike installs · green CI · retro 1.
         omitted, neither exists in the project yet
   - [x] NFR02 baseline recorded: packaged app cold start → DB open
         = 0.94 s on the dev machine (31 Dec); docs sweep done
-  - [ ] Sprint review demo → Jeff's decision · retro 1 · milestone
-        report emailed (`milestone-reports/sprint-1.md`) · weekly
-        email update (last working day of Week 2)
+  - [x] Sprint review → milestone report emailed 31 Dec
+        (`milestone-reports/sprint-1.md`) · retro 1 filed · weekly
+        email sent in the same message; Jeff's accept decision awaited,
+        to be recorded verbatim in `sprints.md` when it lands
   - **Done when:** spike installer installs; green pipeline on `main`;
         exit criteria met; report sent; retro filed.
 

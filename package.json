@@ -8,7 +8,7 @@
     "dev": "node scripts/dev.js dev",
     "start": "node scripts/dev.js preview",
     "build": "electron-vite build",
-    "build:win": "electron-vite build && electron-builder --win --x64",
+    "build:win": "electron-vite build && electron-builder --win --x64 --publish never",
     "test": "vitest run",
     "lint": "eslint .",
     "prepare": "husky",

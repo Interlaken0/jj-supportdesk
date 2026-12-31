@@ -8,7 +8,7 @@ The app never silently updates itself.
 
 | File | Trigger | Does |
 |------|---------|------|
-| `.github/workflows/ci.yml` | push to `main`/`sprint-*`, PRs to `main` | `npm ci` → rebuild native modules for Node tests → commitlint → ESLint → tests (coverage) → build. On `main` pushes, optionally package + upload a build artefact |
+| `.github/workflows/ci.yml` | push to `main`/`week-*`, PRs to `main` | `npm ci --ignore-scripts` → commitlint → Vitest → electron-vite build. ESLint and coverage join once those configs exist |
 | `.github/workflows/release.yml` | `workflow_dispatch` (manual, at sprint end / release candidate) | `commit-and-tag-version` → push changelog+tag → build NSIS installer → SHA-256 checksum → GitHub Release with notes |
 
 ### Workflow hardening (GitHub Actions secure-use guidance)
@@ -37,26 +37,33 @@ The app never silently updates itself.
 Everything CI does must be runnable locally as npm scripts:
 
 ```jsonc
-// package.json (target shape — adjust once scaffolded)
+// package.json (live shape, 31 Dec 2026)
 {
   "scripts": {
-    "dev": "electron-vite dev",
+    "dev": "node scripts/dev.js dev",
+    "start": "node scripts/dev.js preview",
     "build": "electron-vite build",
-    "build:win": "electron-vite build && electron-builder --win",
+    "build:win": "electron-vite build && electron-builder --win --x64",
     "lint": "eslint .",
-    "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:coverage": "vitest run --coverage",
     "release": "commit-and-tag-version"
   }
 }
 ```
 
-Native modules: `postinstall` runs
-`electron-builder install-app-deps` (+ `@electron/rebuild` fallback) so
-better-sqlite3 is built for **Electron**, while `npm test` uses a
-host-Node build, keep the two builds' steps separate in CI
-(`npm rebuild better-sqlite3` before `vitest`).
+`dev`/`start` go through `scripts/dev.js`, which clears the
+machine-wide `ELECTRON_RUN_AS_NODE` variable before spawning
+electron-vite (see AGENTS.md). `format:check`/`test:coverage` join
+when Prettier and a coverage config are actually added; the `lint`
+script exists but ESLint is not installed yet.
+
+Native modules: **none needed.** better-sqlite3 is N-API; its
+prebuilds ship inside the npm tarball and load under both host-Node
+(for Vitest) and Electron (dev and packaged app). No rebuild step,
+no `@electron/rebuild`, no `electron-builder install-app-deps`
+postinstall. CI therefore runs `npm ci --ignore-scripts`: that also
+skips npm's implicit `node-gyp rebuild` triggered by `binding.gyp`,
+which fails on runners without Visual Studio (found Day 9).
 
 ## Commit discipline → automated changelog
 

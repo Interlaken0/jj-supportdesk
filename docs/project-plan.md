@@ -260,11 +260,6 @@ A plain JSON file is a file format, not a non-relational database: it has no ind
 
 ### Architecture
 
-![Process boundary](diagrams/architecture-boundary.svg)
-
-<details>
-<summary>Mermaid source</summary>
-
 ```mermaid
 flowchart TD
     UI[React renderer] -->|Narrow operations| PRE[Preload bridge]
@@ -275,16 +270,9 @@ flowchart TD
     STORE --> FILE[User-selected export or backup]
 ```
 
-</details>
-
 Inter-process communication (IPC) is the controlled boundary between the interface and privileged operations. The renderer receives only the methods it needs; it cannot send arbitrary channels, SQL or file paths. The release loads packaged local assets, with no production HTTP server.
 
 ### Data flow
-
-![Data flow](diagrams/workflow-dataflow.svg)
-
-<details>
-<summary>Mermaid source</summary>
 
 ```mermaid
 flowchart TD
@@ -301,8 +289,6 @@ flowchart TD
     D2 -->|Restored files| P3
 ```
 
-</details>
-
 All data stays on the local machine. External input arrives only through Jeff; no customer system connects directly. Every flow to a data store crosses the validated IPC boundary described above.
 
 ### Content for docs/workflow.md
@@ -312,11 +298,6 @@ All data stays on the local machine. External input arrives only through Jeff; n
 **Inputs:** manually entered issue and customer/product references.  
 **Outputs:** prioritised task, history, solution and searchable closed record.  
 **Exceptions:** invalid input, failed fix, duplicate, reopening, save failure and privacy redaction.
-
-![Workflow](diagrams/workflow-lifecycle.svg)
-
-<details>
-<summary>Mermaid source</summary>
 
 ```mermaid
 flowchart TD
@@ -338,8 +319,6 @@ flowchart TD
     K -->|Yes| M[Close and retain in search]
     M -->|Problem returns| G
 ```
-
-</details>
 
 Exceptional closure follows the reason rules in section 6 and is documented alongside the main flow.
 
@@ -768,7 +747,7 @@ Official technical guidance checked while preparing this plan on 13 October 2026
 - **R10:** [better-sqlite3 API and backup documentation](https://github.com/WiseLibs/better-sqlite3/blob/master/docs/api.md)
 - **R11:** [Node.js LTS release reference](https://nodejs.org/en/blog/release/v24.21.0)
 
-Supplied planning sources: initiation.md; data-model.md; sample-data.json; JJ-SupportDesk_Project_Plan-chat.md; project-plan-devin.md; All-KSBs(3).pdf; Jeff's WhatsApp screenshot. The current reduction supersedes conflicting scope suggestions in those earlier drafts once the detailed baseline is confirmed.
+Supplied planning sources: initiation.md; data-model.md; sample-data.json; JJ-SupportDesk_Project_Plan-chat.md; project-plan draft; All-KSBs(3).pdf; Jeff's screenshot. The current reduction supersedes conflicting scope suggestions in those earlier drafts once the detailed baseline is confirmed.
 
 ## 19. Apprenticeship portfolio evidence coverage
 

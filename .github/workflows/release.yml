@@ -1,0 +1,62 @@
+name: release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Version bump, changelog and tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npm run release
+          echo "TAG=$(git describe --tags --abbrev=0)" >> $env:GITHUB_ENV
+        shell: pwsh
+
+      - name: Push version commit and tag
+        run: |
+          git push origin HEAD:refs/heads/${{ github.ref_name }}
+          git push origin --tags
+
+      - name: Build NSIS installer
+        run: npm run build:win
+
+      - name: SHA-256 checksum
+        shell: pwsh
+        run: |
+          $exe = Get-Item "dist/JJ SupportDesk Setup *.exe" | Select-Object -First 1
+          $hash = (Get-FileHash $exe.FullName -Algorithm SHA256).Hash.ToLower()
+          "$hash  $($exe.Name)" | Out-File -Encoding ascii "$($exe.FullName).sha256"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tag_name: ${{ env.TAG }}
+          files: |
+            dist/*.exe
+            dist/*.sha256
+          generate_release_notes: true

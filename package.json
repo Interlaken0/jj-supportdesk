@@ -1,0 +1,37 @@
+{
+  "name": "jj-supportdesk",
+  "version": "0.0.0",
+  "description": "Offline issue and solution tracker for a single support engineer",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "node scripts/dev.js dev",
+    "start": "node scripts/dev.js preview",
+    "build": "electron-vite build",
+    "build:win": "electron-vite build && electron-builder --win --x64",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "prepare": "husky",
+    "release": "commit-and-tag-version"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@electron-toolkit/utils": "^4.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "commit-and-tag-version": "^13.6.2",
+    "electron": "^45.8.2",
+    "electron-builder": "26.18.1",
+    "electron-vite": "^6.0.0",
+    "husky": "^9.1.7",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

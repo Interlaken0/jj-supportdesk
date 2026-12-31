@@ -26,6 +26,13 @@ better-sqlite3 storage, Zod validation, Vitest + React Testing Library +
 jsdom tests, ESLint + Prettier + markdownlint, electron-builder NSIS,
 GitHub Actions, Node LTS pinned for tooling.
 
+Library-level picks inside the stack: **Zod** over Joi/Yup for
+dependency-free schema validation that works from plain JavaScript at
+the IPC and import boundaries; **Vitest** over Jest because it is
+Vite-native (same transform pipeline as the build), fast, and keeps a
+Jest-compatible API. **better-sqlite3** over sql.js/knex: synchronous
+transactional API without a query-builder abstraction.
+
 ## Reasons
 
 Familiar stack → speed. Bundled runtime → predictable offline install.
@@ -38,10 +45,21 @@ trade-off.
 
 - Positive: fast iteration, one language, proven packaging path.
 - Negative: Chromium bundle size/memory; no static type checking,
-  mitigated by Zod boundary validation + tests; native module rebuild
-  needed for Electron vs host Node (rebuild steps kept separate; the
-  Sprint-1 installer spike de-risks this early, R2).
-- Exact versions: _fill in after Sprint-1 verification; mirror lockfile._
+  mitigated by Zod boundary validation + tests.
+- Exact versions (installed 28-29 Dec 2026, mirror lockfile): electron
+  45.8.2 · electron-vite 6.0.0 · vite 8.4.5 · @vitejs/plugin-react
+  6.3.1 · @electron-toolkit/utils 4.0.0 · react/react-dom 19.3.1 ·
+  @commitlint/cli + config-conventional 21.3.0 · husky 9.1.7 ·
+  commit-and-tag-version 13.6.2 · better-sqlite3 13.2.0 · zod 4.6.7 ·
+  vitest 5.1.2 · lucide-react 1.96.0 · electron-builder 26.18.1 ·
+  tooling on Node LTS v24.22.1. better-sqlite3 is
+  N-API (ABI-stable), so its prebuild loads under Electron with no
+  rebuild; @electron/rebuild was evaluated on 29 Dec and removed as
+  unnecessary.
+  Versions published <7 days before install were pinned down to the
+  newest release that passed the minimum-age rule (vite 8.4.6 → 8.4.5,
+  @vitejs/plugin-react 6.4.0 → 6.3.1, commit-and-tag-version 13.6.3 →
+  13.6.2).
 
 ## Security & testing implications
 

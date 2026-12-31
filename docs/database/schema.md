@@ -5,19 +5,16 @@ SQLite via better-sqlite3 · WAL mode · foreign keys ON · migrations in
 `SchemaMigrations`. IDs are text (`CUS-0001`, `ITM-0042`), never reused.
 Timestamps ISO-8601 UTC. Optional missing values are `NULL`.
 
-> Status: **draft**; confirm final DDL against migrations as they're
-> written in Sprint 1. Mapping decisions from Jeff's `data-model.md`
-> are in `design-notes.md`.
+> Status: **v1 live** (28 Dec 2026): DDL confirmed against migration
+> `001-initial-schema.js` in `src/main/db/migrations/`. Vocabulary
+> columns carry no CHECK constraint because vocabularies live in
+> `settings` (principle 8). Mapping decisions from Jeff's
+> `data-model.md` are in `design-notes.md`.
 
 ## ERD
 
-![Entity-relationship diagram](../diagrams/db-erd.svg)
-
 PNG export: `../portfolio-evidence/screenshots/db-erd.png`
 (generated from this source, 17 Dec 2026).
-
-<details>
-<summary>Mermaid source</summary>
 
 ```mermaid
 erDiagram
@@ -74,8 +71,6 @@ erDiagram
         text target_id FK
     }
 ```
-
-</details>
 
 `settings` and `schema_migrations` are internal stores (key/value
 vocabularies, migration ledger), not domain entities, so they stay off
